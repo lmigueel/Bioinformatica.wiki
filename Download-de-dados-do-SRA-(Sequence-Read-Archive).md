@@ -64,7 +64,7 @@ Os arquivos de saída _1 e _2 serão:
 
 `SRR1657561_1.fastq.gz`   e   `SRR1657561_2.fastq.gz`
 
-Ao final, após extraílo com o _gzip_, você pode verificar o arquivo com o famoso _less_, caso esteja utilizando alguma distribuição Linux:
+Ao final, após extraí-lo com o _gzip_, você pode verificar o arquivo com o famoso _less_, caso esteja utilizando alguma distribuição Linux:
 
 @SRR1657561.1 HWI-ST619:262:C19V8ACXX:4:1101:1974:1974 length=50
 
