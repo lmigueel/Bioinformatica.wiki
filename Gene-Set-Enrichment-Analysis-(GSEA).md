@@ -7,7 +7,7 @@ GSEApy é uma implementação em Python para GSEA e wrapper para Enrichr. GSEApy
 
 ## 1. Instalação
 
-pip install gseapy
+`pip install gseapy`
 
 ## 2. Script em python
 
