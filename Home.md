@@ -18,4 +18,4 @@ Menu de pipelines e dicas:
 
 [8. BLAST](https://github.com/lmigueel/Bioinformatica/wiki/BLAST)
 
-[9. Alinhamentos](https://github.com/lmigueel/Bioinformatica/wiki/Alinhamentos)
+[9. Mapeamento de reads](https://github.com/lmigueel/Bioinformatica/wiki/Mapeamento-de-reads)
