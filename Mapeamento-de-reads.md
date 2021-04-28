@@ -129,7 +129,7 @@ As próximas etapas de conversão para .bam, ordenaçao e visualização são as
 Para saber o total de reads presentes no arquivo .bam, caso não tenha feito o flagstat, você pode rodar:
 
 ```bash
-samtools view -c SRR030257.bam
+samtools view -c SRR030257.paired.bam
 ```
 
 ### Reads mapeados e não mapeados
@@ -137,9 +137,9 @@ samtools view -c SRR030257.bam
 Para você extrair os reads totais que mapearam utilizamos a flag -F 4, e para os não mapeados utilizamos a flag -f 4 :
 
 ```bash
-samtools view -h -F 4 SRR030257.bam > SRR030257_only_mapped.sam
+samtools view -h -F 4 SRR030257.paired.bam > SRR030257_only_mapped.sam
 
-samtools view -h -F 4 SRR030257.bam > SRR030257_unmapped.sam
+samtools view -h -F 4 SRR030257.paired.bam > SRR030257_unmapped.sam
 
 ```
 Caso você deseje saber os reads mapeados e não mapeados, divididos por arquivo de entrada (R1 e R2), você pode executar os comandos abaixo.
@@ -147,17 +147,17 @@ Caso você deseje saber os reads mapeados e não mapeados, divididos por arquivo
 1. R1 não mapeado e R2 mapeado
 
 ```bash
-samtools view -u -f 4 -F 264 SRR030257.bam > SRR030257_unmap_map.bam
+samtools view -u -f 4 -F 264 SRR030257.paired.bam > SRR030257_unmap_map.bam
 ```
 
 2. R1 mapeado e R2 não mapeado 
 ```bash
-samtools view -u -f 8 -F 260 SRR030257.bam > SRR030257_map_unmap.bam
+samtools view -u -f 8 -F 260 SRR030257.paired.bam > SRR030257_map_unmap.bam
 ```
 
 3. R1 e R2 mapeados
 ```bash
-samtools view -u -f 12 -F 256 SRR030257.bam > SRR030257_map_map.bam
+samtools view -u -f 12 -F 256 SRR030257.paired.bam > SRR030257_map_map.bam
 ```
 
 Lembrando que para cada tipo de análise deve ser utilizado corretamente os argumentos de cada mapeador. Por exemplo, análises de EXOMA possuem algumas restrições de match ou mismatches, que são diferentes de análises CNV/SNP.
