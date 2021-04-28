@@ -1,5 +1,5 @@
 ## 1. Sobre
-BLAST é uma ferramenta de busca de alinhamentos locais. O BLAST encontra regiões de similaridade entre sequências biológicas. O programa compara sequências de nucleotídeos ou proteínas com bancos de dados de sequências e calcula a significância estatística. Ele possui acesso e execução online, e pode ser acessado [AQUI](Ihttps://blast.ncbi.nlm.nih.gov/Blast.cgi). Mas, caso queira executar para centenas de sequências, precisará em linha de comando. 
+BLAST é uma ferramenta de busca de alinhamentos locais. O BLAST encontra regiões de similaridade entre sequências biológicas. O programa compara sequências de nucleotídeos ou proteínas com bancos de dados de sequências e calcula a significância estatística. Ele possui acesso e execução online, e pode ser acessado [AQUI](https://blast.ncbi.nlm.nih.gov/Blast.cgi). Mas, caso queira executar para centenas de sequências, precisará em linha de comando. 
 
 Existem vários tipos de BLAST, ou seja, comparações entre as sequências. Isso vai depender do tipo de sequência (DNA ou proteína). Vide abaixo seu resumo retirado do livro “Bioinformatic for Dummies”, Claverie and Notredame, 2007 , com um pequeno complemento de minha parte:
 
@@ -80,3 +80,6 @@ Lembrando que a ideia é sempre a mesma:
 1. Criar o database indexado
 2. Executar o blast correto (Vide Seção 1. Sobre)
 
+## Citação:
+
+ Altschul, S.F., Gish, W., Miller, W., Myers, E.W. & Lipman, D.J. (1990) "Basic local alignment search tool." J. Mol. Biol. 215:403-410.
