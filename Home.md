@@ -17,3 +17,5 @@ Menu de pipelines e dicas:
 [7. Manipulando arquivos FASTA](https://github.com/lmigueel/Bioinformatica/wiki/Manipuando-arquivos-FASTA)
 
 [8. BLAST](https://github.com/lmigueel/Bioinformatica/wiki/BLAST)
+
+[9. Alinhamentos](https://github.com/lmigueel/Bioinformatica/wiki/Alinhamentos)
