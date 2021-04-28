@@ -170,7 +170,7 @@ upset(fromList(listInput), order.by = "freq")
 expressionInput <- c(one = 2, two = 1, three = 2, `one&two` = 1, `one&three` = 4, 
                      `two&three` = 1, `one&two&three` = 2)
 
-upset(fromExpression(expressionInput), order.by = "freq",sets=c("one","two","three")
+upset(fromExpression(expressionInput), order.by = "freq",sets=c("one","two","three"))
 
 upset(fromExpression(expressionInput), number.angles = 45,
       mainbar.y.label = "Genre Intersections",text.scale = 2,order.by = "freq",
