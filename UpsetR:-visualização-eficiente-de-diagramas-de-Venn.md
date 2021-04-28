@@ -151,4 +151,31 @@ Espero ter ajudado. Para mais informações, acessem o Github do UpSetR!
 
 ![](https://cloud.githubusercontent.com/assets/12614369/8468576/18d5ef52-203c-11e5-9f5d-e034ec41c538.png)
 
+```R
+library(UpSetR)
 
+movies <- read.csv(system.file("extdata", "movies.csv", package = "UpSetR"), 
+                   header = T, sep = ";")
+
+upset(movies, nsets = 6, number.angles = 30, point.size = 3.5, line.size = 2, 
+      mainbar.y.label = "Genre Intersections", sets.x.label = "Movies Per Genre", 
+      text.scale = c(1.3, 1.3, 1, 1, 2, 0.75))
+
+
+listInput <- list(one = c(1, 2, 3, 5, 7, 8, 11, 12, 13), two = c(1, 2, 4, 5, 10), 
+                  three = c(1, 5, 6, 7, 8, 9, 10, 12, 13))
+
+upset(fromList(listInput), order.by = "freq")
+
+expressionInput <- c(one = 2, two = 1, three = 2, `one&two` = 1, `one&three` = 4, 
+                     `two&three` = 1, `one&two&three` = 2)
+
+upset(fromExpression(expressionInput), order.by = "freq",sets=c("one","two","three")
+
+upset(fromExpression(expressionInput), number.angles = 45,
+      mainbar.y.label = "Genre Intersections",text.scale = 2,order.by = "freq",
+      sets=c("one","two","three"),point.size=3.5,line.size=2,
+      queries = list(list(query = intersects, 
+                          params = list("one","two"), color = "red", active = TRUE)))     
+ 
+ ```
