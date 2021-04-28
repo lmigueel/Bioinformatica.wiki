@@ -8,4 +8,4 @@ Menu de pipelines:
 
 [3. Download de dados do SRA (Sequence Read Archive)](https://github.com/lmigueel/Bioinformatica/wiki/Download-de-dados-do-SRA-(Sequence-Read-Archive))
 
-[4. Kit de avaliação rápida de FASTA FASTQ]
+[4. Kit de avaliação rápida de FASTA FASTQ](https://github.com/lmigueel/Bioinformatica/wiki/Kit-de-avalia%C3%A7%C3%A3o-r%C3%A1pida-de-FASTA-FASTQ)
