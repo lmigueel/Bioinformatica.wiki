@@ -19,3 +19,5 @@ Menu de pipelines e dicas:
 [8. BLAST](https://github.com/lmigueel/Bioinformatica/wiki/BLAST)
 
 [9. Mapeamento de reads](https://github.com/lmigueel/Bioinformatica/wiki/Mapeamento-de-reads)
+
+[10. DESeq2](https://github.com/lmigueel/Bioinformatica/wiki/DESeq2)
