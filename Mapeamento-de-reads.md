@@ -62,7 +62,7 @@ Agora podemos rodar os mapeamentos com 10 processadores (-t 10), e gerar assim o
 Caso você esteja lidando com arquivos single-end, você deve apenas passar ele como argumento.
 
 ```
-bwa mem -t 4 GCF_000005845.2_ASM584v2_genomic.fna SRR030257_1.fastq SRR030257_2.fastq > SRR030257.paired.sam
+bwa mem -t 10 GCF_000005845.2_ASM584v2_genomic.fna SRR030257_1.fastq SRR030257_2.fastq > SRR030257.paired.sam
 ```
 
 Vamos utilizar o samtools para visualizar as informações do alinhamento. 
