@@ -34,7 +34,9 @@ sed 's/>.*/&OQUEQUISER/' sequencias.fasta > sequencias_renamed.fasta
 
 Caso você tenha executado uma montagem _de novo_ e deseje renomear as  sequencias numericamente, execute:
 
+```bash
 awk '/^>/{print ">" ++i; next}{print}' < sequencias.fasta > sequencias_renamed.fasta
+```
 
 ## 4. Deixando a sequência em uma única linha
 
