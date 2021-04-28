@@ -50,9 +50,10 @@ Vamos tomar como exemplo o arquivo FASTA mencionado no começo. Iremos trocar o 
 ```bash
 seqkit replace -p '.+' -r 'SEQUENCIA_{nr}' sequencias.fasta > sequencias.rename.fa
 ```
-Você também pode passar um arquivo delimitado para ele (names.txt), do mesmo modo que para o phylotools. Esse arquivo NÂO TEM CABEÇALHO.
+Você também pode passar um arquivo delimitado para ele (conversao.txt), do mesmo modo que para o phylotools. Esse arquivo NÂO TEM CABEÇALHO.
 
-seqkit replace -p '(.+)' -r "{kv}" -k names.txt teste.fasta
-
+```bash
+seqkit replace -p '(.+)' -r "{kv}" -k conversao.txt teste.fasta
+```
 
 Vejam mais sobre manipulações de arquivos FASTA aqui. 
