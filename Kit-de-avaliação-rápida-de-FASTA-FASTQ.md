@@ -14,6 +14,7 @@ Conheça mais as funcionalidade do seqkit [aqui](https://bioinf.shenwei.me/seqki
 * Via repositório:
 
 Você pode acessar o repositório do seqkit e baixar a última versão, extrair e usar!
+
 Acesso em: https://github.com/shenwei356/seqkit/releases/tag/v0.16.0
 
 ## 3. Uso
@@ -22,9 +23,9 @@ Acesso em: https://github.com/shenwei356/seqkit/releases/tag/v0.16.0
 
 Com o comando seqkit stats file.fasta você acessa as métricas básicas das sequências no arquivo. Você pode usar o opção *.fasta que ele executa para todos os arquivos presentes na pasta. O output seria:
 
-file     format     type    num_seqs    sum_len    min_len    avg_len    max_len
-
-seqs.fasta FASTA   RNA     28,645  2,949,871 ..9 ..103 ..2,354
+file | format| type |num_seqs | sum_len | min_len | avg_len | max_len
+----|----|----|----|----|----|----|----|
+seqs.fasta| FASTA |  RNA  | 28,645 | 2,949,871 | 9 |103 | 2,354
 
 * Cortes
 
