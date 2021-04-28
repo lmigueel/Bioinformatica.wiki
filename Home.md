@@ -15,3 +15,5 @@ Menu de pipelines e dicas:
 [6. Alterando cabeçalhos de arquivos FASTA](https://github.com/lmigueel/Bioinformatica/wiki/Alterando-cabe%C3%A7alho-de-arquivos-FASTA)
 
 [7. Manipulando arquivos FASTA](https://github.com/lmigueel/Bioinformatica/wiki/Manipuando-arquivos-FASTA)
+
+[8. BLAST](https://github.com/lmigueel/Bioinformatica/wiki/BLAST)
