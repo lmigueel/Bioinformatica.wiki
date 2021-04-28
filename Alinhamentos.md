@@ -5,7 +5,7 @@ O sequenciamento de DNA é obviamente primordial entre essas técnicas, mas o se
 Para verificar as posições dos fragmentos (reads) sequenciados em relação a um genoma de interesse executamos um MAPEAMENTO. 
 Por exemplo, abaixo está um mapeamento executado sobre um genoma. Note que os reads (em vermelho) foram alocados em suas respectivas posições no genoma. As regiões em azul são os éxons. 
 
-![](https://www.rna-seqblog.com/wp-content/uploads/2017/07/processing.png)
+![](https://www.rna-seqblog.com/wp-content/uploads/2017/07/processing.png width="700" height="500">)
 
 Acesse aqui a lista com mais de 50 programas de alinhamento: [AQUI](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software#Short-Read_Sequence_Alignment).
 
