@@ -19,13 +19,18 @@ Repositório do NCBI: [Aqui](https://github.com/ncbi/sra-tools/wiki/01.-Download
 
 Vamos supor que você escolheu a versão do Ubunutu x64. Então:
 
-`wget --output-document sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz`
+```sh
+wget --output-document sratoolkit.tar.gz http://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz
+
+```
 
 `tar -xzvf sratoolkit.tar.gz `
 
 Após extrair o arquivo .tar.gz, basta você adicionar a pasta /bin/ no PATH.
 
-`export PATH=$PATH:/directory/sratoolkit/bin `
+```sh
+export PATH=$PATH:/directory/sratoolkit/bin
+```
 
 ## 3. Testando
 
@@ -66,6 +71,7 @@ Os arquivos de saída _1 e _2 serão:
 
 Ao final, após extraí-lo com o _gzip_, você pode verificar o arquivo com o famoso _less_, caso esteja utilizando alguma distribuição Linux:
 
+```
 @SRR1657561.1 HWI-ST619:262:C19V8ACXX:4:1101:1974:1974 length=50
 
 AGGGANNNNCCTAGCCNGGTCTCCTGGGAAAGGGAGATGTCAGGATGTTG
@@ -77,6 +83,6 @@ AGGGANNNNCCTAGCCNGGTCTCCTGGGAAAGGGAGATGTCAGGATGTTG
 @SRR1657561.2 HWI-ST619:262:C19V8ACXX:4:1101:2169:1982 length=50
 
 CGACCGNNNAGAAAGGNGGTCTTGATTTGGGGTTGGGGATAGACTGGGGC
-
+```
 
 FEITO! o fastq-dump é a principal ferramenta do sra-toolkit. 
