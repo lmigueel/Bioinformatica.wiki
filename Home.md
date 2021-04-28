@@ -11,3 +11,5 @@ Menu de pipelines e dicas:
 [4. Kit de avaliação rápida de arquivos FASTA e FASTQ](https://github.com/lmigueel/Bioinformatica/wiki/Kit-de-avalia%C3%A7%C3%A3o-r%C3%A1pida-de-arquivos-FASTA-e-FASTQ)
 
 [5. UpSetR: visualização eficiente de diagramas de venn](https://github.com/lmigueel/Bioinformatica/wiki/UpsetR:-visualiza%C3%A7%C3%A3o-eficiente-de-diagramas-de-Venn)
+
+[6. Alterando cabeçalhos de arquivos FASTA](https://github.com/lmigueel/Bioinformatica/wiki/Alterando-cabe%C3%A7alho-de-arquivos-FASTA)
