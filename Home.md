@@ -22,4 +22,4 @@ Menu de pipelines e dicas:
 
 [10. DESeq2](https://github.com/lmigueel/Bioinformatica/wiki/DESeq2)
 
-[11. PCA em dados de RNA-Seq](https://github.com/lmigueel/Bioinformatica/wiki/PCA---Principal-Component-Analysis---RNA-Seq)
+[11. PCA em dados de RNA-Seq](https://github.com/lmigueel/Bioinformatica/wiki/PCA--(Principal-Component-Analysis)-em-dados-de-RNA-Seq)
