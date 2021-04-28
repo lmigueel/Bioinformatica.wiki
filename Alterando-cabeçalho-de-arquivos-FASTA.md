@@ -56,4 +56,4 @@ Você também pode passar um arquivo delimitado para ele (conversao.txt), do mes
 seqkit replace -p '(.+)' -r "{kv}" -k conversao.txt teste.fasta
 ```
 
-Vejam mais sobre manipulações de arquivos FASTA aqui. 
+Vejam mais sobre manipulações de arquivos FASTA [aqui](https://github.com/lmigueel/Bioinformatica/wiki/Manipuando-arquivos-FASTA).
