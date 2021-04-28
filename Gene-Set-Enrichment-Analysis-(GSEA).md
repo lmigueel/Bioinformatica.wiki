@@ -15,20 +15,21 @@ Eu particularmente uso o GSEApy para obter o enriquecimento de vias KEGG e Gene 
 
 O script se baseia em passar um ou mais arquivos de entrada, e o enriquecimento ser executado. Os gráficos são bem auto explicativos, mas a lista em .txt do enriquecimento KEGG e GO também são fornecidas como reports (variável _gene_sets_). Ele apenas aceita cinco organismos para o Enrichr: human, mouse, fly, yeast, worm e fish. Abaixo eu tenho como entrada duas listas de genes (up_genes.txt e down_genes.txt).
 
-`import os`
+```python
+import os
 
-`import pandas as pd`
+import pandas as pd
 
-`import numpy as np`
+import numpy as np
 
-`from pandas import DataFrame`
+from pandas import DataFrame
 
-`import gseapy`
+import gseapy
 
 
-`files = ['down_genes.txt','up_genes.txt']`
+files = ['down_genes.txt','up_genes.txt']
 
-`for arq in files:`
+for arq in files:
 
         
         input_file = arq
@@ -50,13 +51,13 @@ O script se baseia em passar um ou mais arquivos de entrada, e o enriquecimento 
                 output = output_folder
                 gseapy.enrichr(gene_list=l,
                         description='pathway',
-                        gene_sets=['KEGG_2019_Human'],
-                        #gene_sets = 'KEGG_2019',
+                        gene_sets=['KEGG_2019_Human','GO_Biological_Process_2018'],
                         organism = org[taxid],
                         outdir=output,
                         top_term=20,
                         cutoff = fdr_cutoff )
 
+```
 ## 3. Output
 
 Um exemplo de output do gráfico de enriquecimento KEGG e GO pode ser encontrado aqui: [Exemplo - GSEApy output](https://gseapy.readthedocs.io/en/latest/_images/gseapy_example_19_0.png)
