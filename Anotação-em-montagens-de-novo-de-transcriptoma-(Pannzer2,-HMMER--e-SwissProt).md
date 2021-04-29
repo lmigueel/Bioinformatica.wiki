@@ -58,7 +58,7 @@ Source code pode ser acessado [aqui](https://github.com/TransDecoder/TransDecode
 Logo após a instalação, vamos utilizar o script TransDecoder.LongOrfs, com a opção de ORF de no mínimo 100aa ou 300bp.
 Para fins educacional, vamos supor que temos o arquivo _transcritos\_brutos.fasta_.
 
-```
+```bash
 TransDecoder.LongOrfs -t transcritos_brutos.fasta -m 100
 ```
 
@@ -103,7 +103,7 @@ Intencionalmente, não fornecemos regras claras e exatas sobre como os valores d
 Verifiquemos o repositório do [PFAM](http://pfam.xfam.org/) que contém o arquivo _Pfam-A.hmm.gz_. O repositório pode ser acessado [aqui](http://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/). Vamos baixá-lo e extraí-lo com o 'hmmscan' (vindo da instalação):
 
 ```bash
-http://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz
+wget http://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/Pfam-A.hmm.gz
 gunzip Pfam-A.hmm.gz hmmpress Pfam-A.hmm
 ```
 Agora executamos o HMMER:
