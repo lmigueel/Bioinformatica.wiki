@@ -75,7 +75,7 @@ dev.off()
 
 Lista de diferenciais ...
 
-```
+```R
 Deseq2_list <- NULL
 for(i in 1:length(res[,1])){
   if(res[i,]$padj <= 0.05){
