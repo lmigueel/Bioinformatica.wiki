@@ -31,7 +31,7 @@ dev.off()
 
 ## 3. Python
 
-O importante aqui é você utilizar a matriz em normalizada pelo TMM, que é normalizada pelo edgeR. Esse output normalizado também pode ser gerado através do script _abundance\_estimates_\to\_matrix.pl_ que está no pacote TRINITY dentro da pasta /util/. Acesse aqui: [script](https://github.com/trinityrnaseq/trinityrnaseq/blob/master/util/abundance_estimates_to_matrix.pl). Acesse o pacote Trinity [aqui](https://github.com/trinityrnaseq/trinityrnaseq/releases).
+O importante aqui é você utilizar a matriz em normalizada pelo TMM, que é normalizada pelo edgeR. Esse output normalizado também pode ser gerado através do script _abundance\_estimates\_to\_matrix.pl_ que está no pacote TRINITY dentro da pasta /util/. Acesse aqui: [script](https://github.com/trinityrnaseq/trinityrnaseq/blob/master/util/abundance_estimates_to_matrix.pl). Acesse o pacote Trinity [aqui](https://github.com/trinityrnaseq/trinityrnaseq/releases).
 
 ```python
 import pandas as pd
