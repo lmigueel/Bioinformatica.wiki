@@ -95,8 +95,59 @@ Com os arquivos .bam em mãos, vou executar a reconstrução dos transcritos.
 Antes de começar necessitamos criar um arquivo contendo o nome de todos os arquivos que serão utilizados na função merge, que junta todas as coordenadas dos genes encontrados em uma única referência através dos overlaps observados. 
 
 ```
-echo -e 'controle_rep1_stringtie.gtf\ncontrole_rep2_stringtie.gtf\ncontrole_rep3_stringtie.gtf\ntratado_rep1_stringtie.gtf\ntempo5_stringtie.gtf\ntempo6_stringtie.gtf ' > mergelist.txt 
+echo -e 'controle_rep1_stringtie.gtf\ncontrole_rep2_stringtie.gtf\ncontrole_rep3_stringtie.gtf\ntratado_rep1_stringtie.gtf\ntratado_rep2_stringtie.gtf\ntratado_rep3_stringtie.gtf ' > mergelist.txt 
 ```
+
+O arquivo ```mergelist.txt``` está da forma:
+
+```
+controle_rep1_stringtie.gtf
+controle_rep2_stringtie.gtf
+controle_rep3_stringtie.gtf
+tratado_rep1_stringtie.gtf
+tratado_rep2_stringtie.gtf
+tratado_rep3_stringtie.gtf 
+```
+Agora podemos partir para a análise do StringTie e gerar os arquivos de coordenadas (GTF) de cada biblioteca. O nome do arquivo deve ser o mesmo no arquivo mergelist.txt.
+
+```bash
+stringtie controle_rep1.bam -p 5 -G genome.gtf -o controle_rep1_stringtie.gtf 
+stringtie controle_rep2.bam -p 5 -G genome.gtf -o controle_rep2_stringtie.gtf 
+stringtie controle_rep3.bam -p 5 -G genome.gtf -o controle_rep3_stringtie.gtf 
+stringtie tratado_rep1.bam -p 5 -G genome.gtf -o tratado_rep1_stringtie.gtf 
+stringtie tratado_rep2.bam -p 5 -G genome.gtf -o tratado_rep2_stringtie.gtf 
+stringtie tratado_rep3.bam -p 5 -G genome.gtf -o tratado_rep3_stringtie.gtf 
+```
+
+Agora podemos executar o merge dos arquivos .GTF e criar uma única referência.
+
+```bash
+stringtie --merge -G genome.gtf -o stringtie_merged.gtf mergelist.txt
+```
+
+Agora podemos extrair as sequências correspondentes.
+
+## Parte 3 - Extraindo as sequências
+
+Agora que temos o arquivo final de coordenadas genômicas (_stringtie\_merged.gtf_), podemos extrair as sequências fasta do arquivo através do programa GFFREAD. Vamos a instalação.
+
+Conda:
+
+```bash
+ conda install -c bioconda gffread 
+```
+
+Para extrair as sequências (arquivo _all\_transcripts.fasta_), basta realizar:
+
+```bash
+gffread stringtie_merged.gff -g genome.fasta -w all_transcripts.fasta​
+```
+
+PRONTO!
+
+## Já possuo o transcriptoma de referência
+
+Caso você já possua o transcriptoma de referência (caso for um arquivo de cDNA), basta partir para as análises de quantificações (ACESSE AQUI) e de expressão diferencial (ACESSE AQUI).
 
 ## Citação
 
