@@ -1,16 +1,16 @@
 ## 1. Sobre
 
-PANNZER (Protein ANNotation with Z-scoRE) é um serviço totalmente automatizado para anotação funcional de proteínas procarióticas e eucarióticas de função desconhecida. A ferramenta foi projetada para prever a descrição funcional (DE) e as classes GO.
+**PANNZER** (Protein ANNotation with Z-scoRE) é um serviço totalmente automatizado para anotação funcional de proteínas procarióticas e eucarióticas de função desconhecida. A ferramenta foi projetada para prever a descrição funcional (DE) e as classes GO.
 
 Pannzer2 é um software bastante divertido que pode te auxiliar bastante após montagens _de novo_. Muita das vezes temos as nossas sequencias em DNA oriundas, por exemplo, de softwares como Trinity ou Velvet, e desejamos anotá-las. 
 
 Manual e exemplos do Pannzer2 podem ser acessados [AQUI](http://ekhidna2.biocenter.helsinki.fi/sanspanz/)
 
-HMMER é usado para pesquisar bancos de dados de sequência para homólogos de sequência e para fazer alinhamentos de sequência. Ele implementa métodos usando modelos probabilísticos chamados modelos ocultos de Markov (HMMs).
+**HMMER** é usado para pesquisar bancos de dados de sequência para homólogos de sequência e para fazer alinhamentos de sequência. Ele implementa métodos usando modelos probabilísticos chamados modelos ocultos de Markov (HMMs).
 
 O HMMER costuma ser usado junto com um banco de dados de perfis, como o Pfam ou muitos dos bancos de dados que participam da Interpro. Mas o HMMER também pode trabalhar com sequências de consulta, não apenas perfis, como o BLAST.
 
-O SwissProt Swiss-Prot é o componente habilmente curado do UniProtKB (produzido pelo consórcio UniProt). Ele contém centenas de milhares de descrições de proteínas, incluindo função, estrutura de domínio, localização subcelular, modificações pós-tradução e variantes caracterizadas funcionalmente. Vamos usar um Blast contra ele. Acesse aqui o [manual do Blast](https://github.com/lmigueel/Bioinformatica/wiki/BLAST).
+O **Swiss-Prot** é o componente habilmente curado do UniProtKB (produzido pelo consórcio UniProt). Ele contém centenas de milhares de descrições de proteínas, incluindo função, estrutura de domínio, localização subcelular, modificações pós-tradução e variantes caracterizadas funcionalmente. Vamos usar um Blast contra ele. Acesse aqui o [manual do Blast](https://github.com/lmigueel/Bioinformatica/wiki/BLAST).
 
 ## 2. Instalação
 
