@@ -89,9 +89,13 @@ Good_Stuff é o número de previsões corretas ou aproximadamente corretas com a
 Intencionalmente, não fornecemos regras claras e exatas sobre como os valores de PPV devem ser usados. Temos previsões mais confiáveis ​​e menos confiáveis ​​nos resultados do PANNZER. A seguir estão as recomendações:
 
 *Baixe os resultados do PANNZER com as pontuações PPV.
+
 *Gere uma lista de valores de limite (exemplos: [0,9, 0,8, 0,7, 0,6, 0,5], [0,8, 0,6, 0,4])
+
 *Gere alguns conjuntos separados de resultados PANNZER, cada um filtrado com o valor de limite selecionado. Mantenha apenas os resultados que têm um VPP maior do que o limite nos resultados.
+
 *Faça algumas análises preliminares downstream com cada conjunto separado.
+
 *Selecione um conjunto (ou conjuntos) que tenham uma boa aparência na análise preliminar para as próximas etapas.
 
 ## 5. HMMER
