@@ -62,7 +62,7 @@ res = as.data.frame(res[order(res$pvalue),])
 Salvando os resultados ...
 
 ```R
-write.table(res, file='DESeq2.DE_results', sep='     ', quote=FALSE)
+write.table(res, file='DESeq2.DE_results', sep='\t', quote=FALSE)
 ```
 
 Salvando o Volcano plot ...
