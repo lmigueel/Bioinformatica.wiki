@@ -17,6 +17,8 @@ Download Rstudio Desktop (instalar após o R): https://rstudio.com/products/rstu
 
 Se você possui uma versão do Windows antiga, cuidado que o R.4.0 pode ser que dê erro na execução. Então teria que instalar um R mais antigo (gosto do 3.6.3 - https://cran.r-project.org/bin/windows/base/old/).
 
+==========================================================================
+
 Aos usuários Mac. Segue:
 
 Binário do R:  https://cran.r-project.org/bin/macosx/
@@ -45,7 +47,9 @@ E depois começar um curso no DataCamp no Youtube. Você pode até fazer antes.
 
 https://www.youtube.com/watch?v=SWxoJqTqo08&list=PLjgj6kdf_snYBkIsWQYcYtUZiDpam7ygg
 
-Você tem que aprender, nesta ordem:
+======================================
+
+De modo geral, você tem que aprender, nesta ordem:
 
 1. R básico - variáveis e loops
 
