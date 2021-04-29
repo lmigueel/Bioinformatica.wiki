@@ -28,4 +28,4 @@ Menu de pipelines e dicas:
 
 [13. Quantificação de reads de dados de RNA-Seq](https://github.com/lmigueel/Bioinformatica/wiki/Quantifica%C3%A7%C3%A3o-de-reads-de-dados-de-RNA-Seq)
 
-[14. Programação em R]
+[14. Programação em R](https://github.com/lmigueel/Bioinformatica/wiki/Programa%C3%A7%C3%A3o-em-R)
