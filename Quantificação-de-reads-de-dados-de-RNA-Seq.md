@@ -60,6 +60,8 @@ kallisto quant -i index_transcritos -o tratado_rep2 -b 1000 -t 7 tratado_rep2_1.
 kallisto quant -i index_transcritos -o tratado_rep3 -b 1000 -t 7 tratado_rep3_1.fastq tratado_rep3_2.fastq
 ```
 
+**IMPORTANTE**: Caso você tenha arquivos single-end você deve utilizar as flags _--single -l X -s 0.001 arquivo.fastq_, onde o valor de X é o tamanho do seu fragmento (pode ser o do read). O desvio padrão pode ser calculado, mas se o tamanho pela [anállise de qualidade](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-qualidade---NGS) está consistente, coloque 0.001 para precauções. 
+
 Note que criaremos as pastas do controle e tratado, com seus respectivos nomes. 
 Dentro de cada pasta existem três essenciais arquivos:
 
@@ -107,12 +109,22 @@ perl ~/trinity/util/abundance_estimates_to_matrix.pl --est_method kallisto --gen
 
 No final teremos os arquivos:
 
+```
 *isoform.counts.matrix: matriz de counts (pode ser utilizada no [DESeq2](https://github.com/lmigueel/Bioinformatica/wiki/DESeq2)
+
 *isoform.TPM.not_cross_norm: matriz de TPM 
+
 *isoform.TMM.EXPR.matrix: matriz normalizada por TMM (pode ser utilizada no em [PCA](https://github.com/lmigueel/Bioinformatica/wiki/PCA--(Principal-Component-Analysis)-em-dados-de-RNA-Seq)
 
+*TMM_info.txt: estatística dos factores de normalização pela profundidade do sequenciamento.
 
+*runTMM.R: script em R para realizar a normalização em TMM
+```
+
+A partir deste ponto, pode ser executadas análises de expressão diferencial. 
 
 ## Citação
 
 Nicolas L Bray, Harold Pimentel, Páll Melsted and Lior Pachter, Near-optimal probabilistic RNA-seq quantification, Nature Biotechnology 34, 525–527 (2016), doi:10.1038/nbt.3519
+
+Grabherr MG, Haas BJ, Yassour M, Levin JZ, Thompson DA, Amit I, Adiconis X, Fan L, Raychowdhury R, Zeng Q, Chen Z, Mauceli E, Hacohen N, Gnirke A, Rhind N, di Palma F, Birren BW, Nusbaum C, Lindblad-Toh K, Friedman N, Regev A. Full-length transcriptome assembly from RNA-seq data without a reference genome. Nat Biotechnol. 2011 May 15;29(7):644-52. doi: 10.1038/nbt.1883. PubMed PMID: 21572440.
