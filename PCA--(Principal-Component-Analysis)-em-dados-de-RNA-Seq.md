@@ -14,6 +14,8 @@ Caso queira saber mais dos arquivos finais de análises de RNA-Seq que podem ser
 library("DESeq")
 countsTable <- read.delim("kallisto.isoform.counts.matrix", header=TRUE, stringsAsFactors=TRUE)
 rownames(countsTable) <- countsTable[,1]
+
+#supondo que temos 2 condições em triplicata (6 colunas)
 countsTable <- countsTable[,2:7]
 conds <- factor(c(names(countsTable)))
 
