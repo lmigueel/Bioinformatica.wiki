@@ -32,3 +32,5 @@ Menu de pipelines e dicas:
 
 [15. Anotação em montagens de novo de transcriptoma (Pannzer2, HMMER e SwissProt)](https://github.com/lmigueel/Bioinformatica/wiki/Anota%C3%A7%C3%A3o-em-montagens-de-novo-de-transcriptoma-(Pannzer2,-HMMER--e-SwissProt))
 
+[16. Manipulação com samtools]
+
