@@ -6,6 +6,8 @@ PCA é um algoritmo determinístico.
 
 A ideia é verificar quanto que as condições de interesse explicam a variância total. As condições que tiverem próximos no plot do PCA possuem viriâncias iguais. A tendência é que as amostras controle fiquem proximas, e as de tratado também.
 
+Caso queira saber mais dos arquivos finais de análises de RNA-Seq que podem ser utilizados nestas análises de PCA, acesse [AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Quantifica%C3%A7%C3%A3o-de-reads-de-dados-de-RNA-Seq).
+
 ## 2. DESeq2
 
 ```R
