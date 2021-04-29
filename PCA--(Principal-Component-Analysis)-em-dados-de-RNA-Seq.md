@@ -54,7 +54,7 @@ bar = pca.fit_transform(foo.transpose())
 bar = pd.DataFrame(bar, index=foo.columns)
 
 targets = foo.columns
-\#o vetor de colors deve ter o tamanho das colunas. Neste caso, por exemplo, temos 6 colunas
+#o vetor de colors deve ter o tamanho das colunas. Neste caso, por exemplo, temos 6 colunas
 colors = ['r', 'r','r','b','b','b']
 
 legend_dict = { 'A' : 'red', 'B' : 'blue' }
