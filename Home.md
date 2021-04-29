@@ -1,4 +1,4 @@
-Welcome to the Bioinformatica wiki!
+Welcome to the Bioinformatica Wiki Brasil!
 
 Menu de pipelines e dicas:
 
