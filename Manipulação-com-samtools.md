@@ -90,26 +90,26 @@ samtools fastq file.bam > file.fastq
 Para você extrair os reads totais que mapearam utilizamos a flag -F 4, e para os não mapeados utilizamos a flag -f 4 :
 
 ```bash
-samtools view -h -F 4 SRR030257.paired.bam > SRR030257_only_mapped.sam
+samtools view -h -F 4 file.paired.bam > file_only_mapped.sam
 
-samtools view -h -F 4 SRR030257.paired.bam > SRR030257_unmapped.sam
+samtools view -h -F 4 file.paired.bam > file_unmapped.sam
 ```
 Caso você deseje saber os reads mapeados e não mapeados, divididos por arquivo de entrada (R1 e R2), você pode executar os comandos abaixo.
 
 1. R1 não mapeado e R2 mapeado
 
 ```bash
-samtools view -u -f 4 -F 264 SRR030257.paired.bam > SRR030257_unmap_map.bam
+samtools view -u -f 4 -F 264 file.paired.bam > file_unmap_map.bam
 ```
 
 2. R1 mapeado e R2 não mapeado 
 ```bash
-samtools view -u -f 8 -F 260 SRR030257.paired.bam > SRR030257_map_unmap.bam
+samtools view -u -f 8 -F 260 file.paired.bam > file_map_unmap.bam
 ```
 
 3. R1 e R2 mapeados
 ```bash
-samtools view -u -f 12 -F 256 SRR030257.paired.bam > SRR030257_map_map.bam
+samtools view -u -f 12 -F 256 file.paired.bam > file_map_map.bam
 ```
 
 ### 9. Ver alinhamento no terminal
