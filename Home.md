@@ -34,5 +34,5 @@ Menu de pipelines e dicas:
 
 [16. Manipulação com samtools](https://github.com/lmigueel/Bioinformatica/wiki/Manipula%C3%A7%C3%A3o-com-samtools)
 
-[17. Inspecionando variantes com o IGV (Integrative Genomics Viewer)](https://github.com/lmigueel/Bioinformatica/wiki/Inspecionando-variantes-com-o-IGV-(Integrative-Genomics-Viewer)
+[17. Inspecionando variantes com o IGV (Integrative Genomics Viewer)](https://github.com/lmigueel/Bioinformatica/wiki/Inspecionando-variantes-com-o-IGV-(Integrative-Genomics-Viewer))
 
