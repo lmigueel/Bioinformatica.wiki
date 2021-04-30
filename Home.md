@@ -37,3 +37,5 @@ Menu de pipelines e dicas:
 [17. Inspecionando variantes com o IGV (Integrative Genomics Viewer)](https://github.com/lmigueel/Bioinformatica/wiki/Inspecionando-variantes-com-o-IGV-(Integrative-Genomics-Viewer))
 
 [18. Limpeza de reads (Trimagem)](https://github.com/lmigueel/Bioinformatica/wiki/Limpeza-de-reads-(Trimagem))
+
+[19. Expressão diferencial com Sleuth](https://github.com/lmigueel/Bioinformatica/wiki/Express%C3%A3o-diferencial-com-Sleuth)
