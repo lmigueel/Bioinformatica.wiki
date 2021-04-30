@@ -39,3 +39,5 @@ Menu de pipelines e dicas:
 [18. Limpeza de reads (Trimagem)](https://github.com/lmigueel/Bioinformatica/wiki/Limpeza-de-reads-(Trimagem))
 
 [19. Expressão diferencial com Sleuth](https://github.com/lmigueel/Bioinformatica/wiki/Express%C3%A3o-diferencial-com-Sleuth)
+
+[20. Diferenças entre TPM, FPKM e RPFM](https://github.com/lmigueel/Bioinformatica/wiki/Diferen%C3%A7as-entre-TPM,-FPKM-e-RPFM)
