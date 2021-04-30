@@ -18,7 +18,7 @@ Outras funcionalidades importantes antes de começar:
 
 
 
-## Inspecionando
+## 2. Inspecionando
 
 Existe um pipeline super legal do Cancer Research UK Cambridge Institute  pode ser acessador [AQUI](https://bioinformatics-core-shared-training.github.io/intro-to-IGV/InspectingVariantsInIGV.html).
 
