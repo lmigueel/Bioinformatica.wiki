@@ -32,7 +32,7 @@ Em um exemplo no artigo, DESeq2 e voom foram executados nos mesmos dados com res
 
 ## 4. Pipeline básico (par-a-par)
 
-Aqui vamos realizar uma comparação entre tratado (HS) e controle (CT). VocÊ deve ter quantificado as bibliotecas com o kallisto ([VEJA AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Quantifica%C3%A7%C3%A3o-de-reads-de-dados-de-RNA-Seq) e o nome das pastas igual ao SRA ID. Assim estão descritos:
+Aqui vamos realizar uma comparação entre tratado (HS) e controle (CT). VocÊ deve ter quantificado as bibliotecas com o kallisto ([VEJA AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Quantifica%C3%A7%C3%A3o-de-reads-de-dados-de-RNA-Seq)) e o nome das pastas igual ao SRA ID. Assim estão descritos:
 
 condição | SRA ID
 ----|----
