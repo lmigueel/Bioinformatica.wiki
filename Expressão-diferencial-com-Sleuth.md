@@ -151,6 +151,17 @@ plot_bootstrap(so, "geneX", units = "est_counts", color_by = "condition")
 plot_bootstrap(so, "geneX", units = "tpm", color_by = "condition")  
 ```
 
+## 5. Análise temporal
+
+O primeiro problema é definir o que queremos dizer com expresso diferencialmente no contexto de uma série temporal. Para um experimento do tipo tratamento versus controle, é simples: quais genes são mais ou menos expressos na condição de tratamento em comparação com o controle? A primeira generalização que vem à mente seria encontrar genes cujo nível aumenta ou diminui com os pontos de tempo. Isso significa encontrar correlação com pontos de tempo e se resume a regressão linear de expressão com pontos de tempo. No entanto, isso irá mascarar genes potencialmente interessantes que podem, por exemplo, atingir o pico no meio da série temporal. O que queremos é descobrir se a expressão de um gene segue um padrão geral em um grau mais elevado do que apenas o ruído.
+
+Em uma estrutura de modelagem linear, como Sleuth, uma solução comum para isso é usar splines naturais. Dado um número de graus de liberdade para um modelo spline natural, nós serão colocados ao longo dos quantis das observações do eixo do tempo, que definirão os polinômios de base com suporte local.
+
+A ideia agora é comparar o modelo de expressão de um gene que inclui os termos polinomiais que dependem do tempo, com um modelo que inclui apenas o termo ruído (base). 
+
+O script da análise temporal pode ser acessado [aqui](https://www.nxn.se/valent/timecourse-analysis-with-sleuth).
+
+
 ## Citação
 
 Pimentel, H., Bray, N., Puente, S. et al. Differential analysis of RNA-seq incorporating quantification uncertainty. Nat Methods 14, 687–690 (2017). https://doi.org/10.1038/nmeth.4324
