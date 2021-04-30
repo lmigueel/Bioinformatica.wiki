@@ -151,4 +151,9 @@ plot_bootstrap(so, "geneX", units = "est_counts", color_by = "condition")
 plot_bootstrap(so, "geneX", units = "tpm", color_by = "condition")  
 ```
 
+## Citação
+
+Pimentel, H., Bray, N., Puente, S. et al. Differential analysis of RNA-seq incorporating quantification uncertainty. Nat Methods 14, 687–690 (2017). https://doi.org/10.1038/nmeth.4324
+
+
 
