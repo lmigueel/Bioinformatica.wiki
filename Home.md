@@ -43,3 +43,5 @@ Menu de pipelines e dicas:
 [20. Diferenças entre TPM, FPKM e RPFM](https://github.com/lmigueel/Bioinformatica/wiki/Diferen%C3%A7as-entre-TPM,-FPKM-e-RPFM)
 
 [21. Enriquecimento GO (topGO): principalmente para montagens de novo](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-GO-(topGO):-principalmente-para-montagens-de-novo)
+
+[22. Comparação entre duas redes biológicas (BioNetComp)](https://github.com/lmigueel/Bioinformatica/wiki/Compara%C3%A7%C3%A3o-entre-duas-redes-biol%C3%B3gicas-(BioNetComp))
