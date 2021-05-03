@@ -69,7 +69,7 @@ A saída no arquivo 'saida_classificacao_yeast.txt' será algo assim:
 
 sequence_name	|coding_score	|classification
 ----|----|----|
-transcrip\_1|	0.99022	|coding
+transcript\_1|	0.99022	|coding
 transcript\_2|0.84718|	coding
 transcript\_3|0.99713|	coding
 transcript\_4	|0.02638	|noncoding
