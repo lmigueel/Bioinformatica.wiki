@@ -83,6 +83,8 @@ Filtrando pelos noncoding, você tem seus candidatos.
 
 * Nas sequências codantes você deve deixar apenas as que possuem a opção detalhada, no GTF, por exemplo, do START ou STOP codon. Ajuda bastante os classificadores. 
 
+* Você pode buscar dataset gerais de algumas classes, como plantas ou fungos. Deixo como exemplo o [Ensembl Fungi](https://fungi.ensembl.org/index.html).
+
 ## Citação
 
 Camargo, A. P., Sourkov, V., Pereira, G. A. G. & Carazzolle, M. F.. "RNAsamba: neural network-based assessment of the protein-coding potential of RNA sequences" NAR Genomics and Bioinformatics 2, lqz024 (2020).
