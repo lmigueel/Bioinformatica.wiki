@@ -45,3 +45,5 @@ Menu de pipelines e dicas:
 [21. Enriquecimento GO (topGO): principalmente para montagens de novo](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-GO-(topGO):-principalmente-para-montagens-de-novo)
 
 [22. Comparação entre duas redes biológicas (BioNetComp)](https://github.com/lmigueel/Bioinformatica/wiki/Compara%C3%A7%C3%A3o-entre-duas-redes-biol%C3%B3gicas-(BioNetComp))
+
+[23. Identificação de RNA não condantes (Long non coding RNAs ou long ncRNAs ou lncRNA) (RNAsamba)](https://github.com/lmigueel/Bioinformatica/wiki/Identifica%C3%A7%C3%A3o-de-RNA-n%C3%A3o-condantes-(Long-non-coding-RNAs-ou-long-ncRNAs-ou-lncRNA)-(RNAsamba))
