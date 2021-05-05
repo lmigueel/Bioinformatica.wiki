@@ -79,7 +79,7 @@ Filtrando pelos noncoding, você tem seus candidatos.
 
 #### Dicas
 
-* Você pode melhorar sua classificação passando para o ```rnasamba train``` a opção _-p_ com os arquivos de proteinas traduzidas (_-p translated.fasta_). 
+* Você pode melhorar sua classificação passando para o ```rnasamba-train``` a opção _-p_ com os arquivos de proteinas traduzidas (_-p translated.fasta_). 
 
 * Nas sequências codantes você deve deixar apenas as que possuem a opção detalhada, no GTF, por exemplo, do START ou STOP codon. Ajuda bastante os classificadores. 
 
