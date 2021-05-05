@@ -48,13 +48,13 @@ Para isso, baixaremos no (Ensembl de levedura)[https://www.ensembl.org/Saccharom
 Após extrair os arquivos, vamos criar nosso arquivo de treinamento chamado 'yeast_model'. Os argumentos, nesta ordem, são:
 
 ```bash
-rnasamba train output_file coding.fasta noncoding.fasta
+rnasamba-train output_file coding.fasta noncoding.fasta
 ```
 
 Então, para nosso exemplo:
 
 ```bash
-rnasamba train yeast_model Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa Saccharomyces_cerevisiae.R64-1-1.ncrna.fa
+rnasamba-train yeast_model Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa Saccharomyces_cerevisiae.R64-1-1.ncrna.fa
 ```
 
 ### Testando
@@ -63,7 +63,7 @@ Vamos supor que você reconstruiu transcritos utilizando o HISAT2 + STRINGTIE ou
 Geraremos um arquivo de saída chamado 'saida_classificacao_yeast.txt', que posui o ID do transcrito e um score. Esse score diz à respeito do transcrito ser codante ou não. Queremos valores próximos de zero, pois significa que ele tem grandes chances de ser noncoding. 
 
 ```bash
-rnasamba classify saida_classificacao_yeast.txt all_transcripts.fa yeast_model.hdf5
+rnasamba-classify saida_classificacao_yeast.txt all_transcripts.fa yeast_model.hdf5
 ```
 A saída no arquivo 'saida_classificacao_yeast.txt' será algo assim:
 
