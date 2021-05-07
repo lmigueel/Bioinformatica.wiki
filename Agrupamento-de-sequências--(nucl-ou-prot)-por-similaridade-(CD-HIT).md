@@ -99,7 +99,7 @@ cd-hit-est -i montagem.fasta -o montagem_95 -c 0.95 -T 8
 Caso queira comparar dois arquivos contendo dois grupos em nucletídeos (_db1.fasta_ e _db2.fasta_):
 
 ```bash
-cd-hit-est-2d -i db1.fasta -i2 db2.fasta -o db2_final -c 0.9 -T 8
+cd-hit-est-2d -i db1.fasta -i2 db2.fasta -o db2_final -c 0.95 -T 8
 ```
 
 
