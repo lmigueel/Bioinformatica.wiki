@@ -66,7 +66,7 @@ p.adjust(p, method="BH") # Benjamini-Hochberg
 
 Vamos supor agora que estamos lidando com genes da classe funcional de resposta imune (_immune response_), e possuímos uma lista de 100 genes. Será que os genes de resposta imune estão super-representados em nossa lista de 100 genes? Vamos fazer uma tabelinha rápida e usar o ```phyper```.
 
-| Total | genes em resposta imune | genes em não resposta imune |
+-| Total | genes em resposta imune | genes em não resposta imune 
 ----|-----|-----|------|
 Background|30.000|600|29400|
 Minha lista | 100| 10 | 90 |
