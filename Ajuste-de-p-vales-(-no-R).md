@@ -23,7 +23,7 @@ obtemos:
 ```
 
 ```R
-p.adjust(p, method="holm")
+> p.adjust(p, method="holm")
  [1] 1.8e-03 3.0e-04 1.0e-02 3.3e-06 6.0e-07 1.8e-03 1.5e-01 4.2e-01 9.8e-01 2.4e-03
 [11] 2.1e-03 8.0e-02
 ```
