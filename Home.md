@@ -52,4 +52,4 @@ Menu de pipelines e dicas:
 
 [25. Enriquecimento com teste hipergeométrico (Hypergeometric test)](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-com-teste-hipergeom%C3%A9trico-(Hypergeometric-test))
 
-[26. Ajuste de valores p (p-values) (no r)](https://github.com/lmigueel/Bioinformatica/wiki/Ajuste-de-valores--p-(pvalues)-(no-R))
+[26. Ajuste de valores p (p-values) (no R)](https://github.com/lmigueel/Bioinformatica/wiki/Ajuste-de-valores--p-(pvalues)-(no-R))
