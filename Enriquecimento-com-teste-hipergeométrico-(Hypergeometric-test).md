@@ -1,6 +1,6 @@
 ## 1. Sobre
 
-O propósito de um teste de enriquecimento de genes, por exemplo os diferenciais entre duas condições, é você identificar quais genes estão super-representados a partir de uma lista de genes de entrada, levando em conta um base de dados conhecida (background). Mas isso podemos expandir para qualquer tipo de análise, inclusive para Metagenômica, onde você possui um background com a taxonômia de todas as suas OTUs, e deseja descobrir se uma classe delas está enriquecida. 
+O propósito de um teste de enriquecimento de genes, por exemplo os diferenciais entre duas condições, é você identificar quais genes estão super-representados a partir de uma lista de genes de entrada, levando em conta um base de dados conhecida (background). Mas isso podemos expandir para qualquer tipo de análise, inclusive para Metagenômica, onde você possui um background com a taxonomia de todas as suas OTUs, e deseja descobrir se uma classe delas está enriquecida. 
 
 Uma maneira de realizar este enriquecimento é através do **Teste Hipergeométrico**. Em um primeiro momento, modelamos a associação entre genes e classe GO usando uma distribuição hipergeométrica. O exemplo clássico para o hipergeométrico é a seleção aleatória de bolas _k_ em uma urna contendo _m_ bolas "marcadas" e _n_ "não marcadas", e a observação de uma amostra que contém _x_ bolas marcadas.
 
@@ -55,7 +55,7 @@ Ela irá retornar o p-value:
 
 ou seja, a classe funcional (_cell cycle_) (GO:0007049) está enriquecida, segundo a minha lista de entrada com p-value = 4.989683e-12. 
 
-Importante mencionar que para ajustar seus p-values no R, voce pode usar a função ```p.adjust(p)```, onde p é o vetor de p-values. Como estamod calculando para várias classes de GO, os softwares de enriquecimento sempre ajustam os valores  de _p_. Sendo assim, caso tenha executado o cálculo com o ```phyper`` algumas vezes para algumas classes, utilize:
+Importante mencionar que para ajustar seus p-values no R, você pode usar a função ```p.adjust(p)```, onde p é o vetor de p-values. Como estamos calculando para várias classes de GO, os softwares de enriquecimento sempre ajustam os valores  de _p_. Sendo assim, caso tenha executado o cálculo com o ```phyper``` algumas vezes para algumas classes, utilize:
 ```R
 p.adjust(p, method="bonferroni") # método de Bonferroni (multiplicação simples)
 p.adjust(p, method="holm") # método de Holm-Bonferroni (mais potente que o Bonferroni)
