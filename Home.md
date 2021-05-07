@@ -49,3 +49,5 @@ Menu de pipelines e dicas:
 [23. Identificação de RNA não condantes (Long non coding RNAs ou long ncRNAs ou lncRNA) (RNAsamba)](https://github.com/lmigueel/Bioinformatica/wiki/Identifica%C3%A7%C3%A3o-de-RNA-n%C3%A3o-condantes-(Long-noncoding-RNAs-ou-long-ncRNAs-ou-lncRNA)-(RNAsamba))
 
 [24. Agrupamento de sequências (nucl ou prot) por similaridade (CD HIT)](https://github.com/lmigueel/Bioinformatica/wiki/Agrupamento-de-sequ%C3%AAncias--(nucl-ou-prot)-por-similaridade-(CD-HIT))
+
+[25. Enriquecimento com teste hipergeométrico (Hypergeometric test)](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-com-teste-hipergeom%C3%A9trico-(Hypergeometric-test))
