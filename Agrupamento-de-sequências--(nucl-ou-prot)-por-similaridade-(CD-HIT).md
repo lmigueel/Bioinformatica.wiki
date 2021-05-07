@@ -44,6 +44,8 @@ Eu, particularmente, uso o CD-HIT em dois momentos:
 
 Imagine que, após uma montagem, um arquivo chamado ```montagem.fasta``` foi gerado. Esse arquivo pode estar em nucleotídeo (usamos o CD-HIT-EST) ou em proteína (usamos o CD-HIT). O parâmetro mais importante é a flag _-c_, que representa o **valor da similaridade de entre as sequências**. Quanto mais próximo de 1, maior é a similaridade que você deseja. Por exemplo, com a opção _-c 1.0_, significa 100% de identidade (limite para entrar no cluster), já _-c 0.9_, significa 90% de identidade (limite para entrar no cluster).
 
+Normalmente sequências menores são verificadas dentro das maiores. Esse agrupamento verifica essas sequências criadas a partir de quebras.
+
 ### EM PROTEÍNA
 
 Para agrupar **sequências semelhantes de proteínas** em um único arquivo utilize, com similaridade de 90% (_-c 0.90_) e 8 processadores (_-T 8_):
@@ -58,16 +60,14 @@ A saída será:
 >Cluster 0
 0 2799aa, >PF04998.6|RPOC2_CHLRE/275-3073... *
 >Cluster 1
-0 2214aa, >PF06317.1|Q6Y625_9VIRU/1-2214... at 80%
-1 2215aa, >PF06317.1|O09705_9VIRU/1-2215... at 84%
+0 2184aa, >PF06317.1|Q6Y625_9VIRU/1-2214... at 90%
+1 2215aa, >PF06317.1|O09705_9VIRU/1-2215... at 99%
 2 2217aa, >PF06317.1|Q6Y630_9VIRU/1-2217... *
-3 2216aa, >PF06317.1|Q6GWS6_9VIRU/1-2216... at 84%
-4 527aa, >PF06317.1|Q67E14_9VIRU/6-532... at 63%
+3 527aa,  >PF06317.1|Q67E14_9VIRU/6-532... at 100%
 >Cluster 2
-0 2202aa, >PF06317.1|Q6UY61_9VIRU/8-2209... at 60%
+0 2200aa, >PF06317.1|Q6UY61_9VIRU/8-2209... at 99%
 1 2208aa, >PF06317.1|Q6IVU4_JUNIN/1-2208... *
-2 2207aa, >PF06317.1|Q6IVU0_MACHU/1-2207... at 73%
-3 2208aa, >PF06317.1|RRPO_TACV/1-2208... at 69%
+2 2200aa, >PF06317.1|Q6IVU0_MACHU/1-2207... at 99%
 ```
 onde, 
 
