@@ -51,3 +51,5 @@ Menu de pipelines e dicas:
 [24. Agrupamento de sequências (nucl ou prot) por similaridade (CD HIT)](https://github.com/lmigueel/Bioinformatica/wiki/Agrupamento-de-sequ%C3%AAncias--(nucl-ou-prot)-por-similaridade-(CD-HIT))
 
 [25. Enriquecimento com teste hipergeométrico (Hypergeometric test)](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-com-teste-hipergeom%C3%A9trico-(Hypergeometric-test))
+
+[26. Ajuste de valores p (p-values) (no r)](https://github.com/lmigueel/Bioinformatica/wiki/Ajuste-de-valores--p-(pvalues)-(no-R))
