@@ -47,3 +47,5 @@ Menu de pipelines e dicas:
 [22. Comparação entre duas redes biológicas (BioNetComp)](https://github.com/lmigueel/Bioinformatica/wiki/Compara%C3%A7%C3%A3o-entre-duas-redes-biol%C3%B3gicas-(BioNetComp))
 
 [23. Identificação de RNA não condantes (Long non coding RNAs ou long ncRNAs ou lncRNA) (RNAsamba)](https://github.com/lmigueel/Bioinformatica/wiki/Identifica%C3%A7%C3%A3o-de-RNA-n%C3%A3o-condantes-(Long-noncoding-RNAs-ou-long-ncRNAs-ou-lncRNA)-(RNAsamba))
+
+[24. ](https://github.com/lmigueel/Bioinformatica/wiki/Agrupamento-de-sequ%C3%AAncias--(nucl-ou-prot)-por-similaridade-(CD-HIT))
