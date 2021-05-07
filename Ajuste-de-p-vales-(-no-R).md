@@ -2,9 +2,11 @@
 
 Importante mencionar que para ajustar seus p-values no R, você pode usar a função _p.adjust(p)_, onde p é o vetor de p-values. Por exemplo, vamos supor que estejamos calculando o p-value enriquecido por hipergeométrica para várias classes de GO. Os softwares de enriquecimento sempre ajustam os valores de p ([Panther](http://www.pantherdb.org/), [David](https://david.ncifcrf.gov/) ...). Sendo assim, caso tenha executado o cálculo com o ```phyper``` algumas vezes para algumas classes, utilize:
 
+```R
 p.adjust(p, method="bonferroni") # método de Bonferroni (multiplicação simples)
 p.adjust(p, method="holm") # método de Holm-Bonferroni (mais potente que o Bonferroni)
 p.adjust(p, method="BH") # Benjamini-Hochberg
+```
 
 Após executar para o vetor p contendo 12 p-values
 
