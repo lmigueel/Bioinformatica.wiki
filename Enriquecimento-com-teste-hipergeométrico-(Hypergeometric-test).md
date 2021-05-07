@@ -85,5 +85,13 @@ ou até utilizando a matriz para o teste de Fisher:
 
 ou seja, a classe funcional _immune response_ está enriquecida.
 
-## 5. Exemplo 3
+## Citação
+
+https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html
+
+http://pedagogix-tagc.univ-mrs.fr/courses/ASG1/practicals/go_statistics_td/go_statistics_td_2015.html
+
+https://en.wikipedia.org/wiki/Hypergeometric_distribution
+
+
 
