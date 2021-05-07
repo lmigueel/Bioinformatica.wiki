@@ -57,8 +57,8 @@ ou seja, a classe funcional (_cell cycle_) (GO:0007049) está enriquecida, segun
 
 Importante mencionar que para ajustar seus p-values no R, voce pode usar a função ```p.adjust(p)```, onde p é o vetor de p-values. Como estamod calculando para várias classes de GO, os softwares de enriquecimento sempre ajustam os valores  de _p_. Sendo assim, caso tenha executado o cálculo com o ```phyper`` algumas vezes para algumas classes, utilize:
 ```R
-p.adjust(p, method="bonferroni") # Bonferroni method, simple multiplication
-p.adjust(p, method="holm") # Holm-Bonferroni method, more powerful than Bonferroni
+p.adjust(p, method="bonferroni") # Bonferroni method, multiplicação simples
+p.adjust(p, method="holm") # Holm-Bonferroni method, mais potente que o Bonferroni
 p.adjust(p, method="BH") # Benjamini-Hochberg
 ```
 
