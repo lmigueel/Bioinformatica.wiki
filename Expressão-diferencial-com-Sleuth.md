@@ -135,6 +135,16 @@ dev.off()
 **3. PCA**
 ```R
 plot_pca(so, color_by = 'condition')
+#ou
+#caso queira deixar somente pontos e não labels: text_labels = FALSE
+png("pca-transcritos.png",height = 8, width = 10, 
+     units = 'in',res=600)
+
+plot_pca(so,pc_x = 1L, pc_y = 2L, use_filtered = TRUE,
+  units = "est_counts", text_labels = TRUE, color_by = "condition",
+  point_size = 3)
+
+dev.off()
 ```
 
 **4. Densidade**
