@@ -161,6 +161,18 @@ plot_bootstrap(so, "geneX", units = "est_counts", color_by = "condition")
 plot_bootstrap(so, "geneX", units = "tpm", color_by = "condition")  
 ```
 
+**6. Salvando resultados
+
+Sempre é bom salvar o objeto _'so'_ do sleuth, assim podemos carregar ele a qualquer momento e usá-lo. Dica muito importante para aquele que utiliza o RStudio, por exemplo. Não esqueça de carregar a library _sleuth_ após carregar o objeto salvo para utilizar as funções novamente.
+
+```R
+# Salva o objeto 'so'
+saveRDS(so, "so_sleuth.rds")
+
+# Restaura ele em qualquer momento (nome qualquer)
+so <- readRDS("so_sleuth.rds")
+```
+
 ## 5. Análise temporal
 
 O primeiro problema é definir o que queremos dizer com expresso diferencialmente no contexto de uma série temporal. Para um experimento do tipo tratamento versus controle, é simples: quais genes são mais ou menos expressos na condição de tratamento em comparação com o controle? A primeira generalização que vem à mente seria encontrar genes cujo nível aumenta ou diminui com os pontos de tempo. Isso significa encontrar correlação com pontos de tempo e se resume a regressão linear de expressão com pontos de tempo. No entanto, isso irá mascarar genes potencialmente interessantes que podem, por exemplo, atingir o pico no meio da série temporal. O que queremos é descobrir se a expressão de um gene segue um padrão geral em um grau mais elevado do que apenas o ruído.
