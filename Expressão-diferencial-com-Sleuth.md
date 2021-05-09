@@ -161,7 +161,7 @@ plot_bootstrap(so, "geneX", units = "est_counts", color_by = "condition")
 plot_bootstrap(so, "geneX", units = "tpm", color_by = "condition")  
 ```
 
-**6. Salvando resultados
+**6. Salvando resultados**
 
 Sempre é bom salvar o objeto _'so'_ do sleuth, assim podemos carregar ele a qualquer momento e usá-lo. Dica muito importante para aquele que utiliza o RStudio, por exemplo. Não esqueça de carregar a library _sleuth_ após carregar o objeto salvo para utilizar as funções novamente.
 
