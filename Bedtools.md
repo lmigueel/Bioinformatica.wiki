@@ -1,3 +1,3 @@
 ## 1. Sobre
 
-logo em breve.
+logo em breve. Texto sendo elaborado.
