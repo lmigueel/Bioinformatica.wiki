@@ -68,8 +68,10 @@ Linha de comando:  ```bedtools sort -i <file.bed> > <output_file.sort.bed>```, o
 #### BEDTools getfasta
 Extrai sequências de um arquivo FASTA para cada um dos intervalos definidos em um arquivo BED/GFF/VCF. Por padrão, o cabeçalho FASTA para cada sequência extraída será formatado da seguinte maneira: “<crom>: <início> - <end>”.
 
+![](https://bedtools.readthedocs.io/en/latest/_images/getfasta-glyph.png)
+
 Vamos ao exemplo:
-```bash
+```
 $ cat test.fa
 >chr1
 AAAAAAAACCCCCCCCCCCCCGCTACTGGGGGGGGGGGGGGGGGG
@@ -88,6 +90,76 @@ $ cat test.fa.out
 >chr1:5-10
 AAACC
 ```
+
+Linha de comando: ```bedtools getfasta -fi <file.fasta> -bed <file.gff> -s -fo <output_file.fasta>```, onde: 
+
+_-fi_: Entrada no formato FASTA.
+_-bed_: Arquivo no formato BED que se deseja extrair as coordenadas.
+_-s_: Considerar a fita. Padrão: as informações da fita são ignoradas.
+_-fo_: Saída no formato FASTA.
+
+#### BEDTools complemente
+Retorna todos os intervalos em um genoma que não são cobertos por pelo menos um intervalo no arquivo de entrada BED/GFF/VCF e assim gera os arquivos com as regiões intergênicas.
+
+![](https://bedtools.readthedocs.io/en/latest/_images/complement-glyph.png)
+
+Vamos ao exemplo:
+```
+$ cat A.bed
+chr1  100  200
+chr1  400  500
+chr1  500  800
+
+$ cat my.genome
+chr1  1000
+chr2  800
+
+$ bedtools complement -i A.bed -g my.genome
+chr1  0   100
+chr1  200 400
+chr1  800 1000
+chr2  0   800
+```
+
+Linha de comando: ```bedtools complement -i <file.gff> -g <lenght.txt> > <output_file.itt>```, onde
+
+_-i_: Entrada no formato BED/GFF/VCF.
+_-g_: Arquivo contendo a quantidade de sequência de cada header (exemplo: chr1\t593)
+
+#### BEDTools merge
+Combina regiões sobrepostas ou com intervalos determinados pelo usuário.
+
+![](https://bedtools.readthedocs.io/en/latest/_images/merge-glyph.png)
+
+Vamos ao exemplo:
+```
+$ cat A.bed
+chr1  100  200
+chr1  180  250
+chr1  250  500
+chr1  501  1000
+
+$ bedtools merge -i A.bed
+chr1  100  500
+chr1  501  1000
+```
+
+Linha de comando: ```bedtools merge -i <file.bed> -s -c 2,4,4,4,5,6 -o count,mean,min,max,collapse,distinct > <output_file.bed>```, onde:
+
+_-i_: Entrada no formato BED/GFF/VCF.
+_-s_: Considerar a fita. Padrão: as informações da fita são ignoradas.
+_-c_: Especificar as colunas do arquivo de entrada para operar (consulte a opção -o). Várias colunas podem ser especificadas em uma lista delimitada por vírgulas.
+_-o_: Especifique a operação que deve ser aplicada -c. Operações válidas: soma; mínimo; máximo; absmin; absma;, média mediana; recolher (ou seja, imprimir uma lista delimitada (duplicatas permitidas)); distinto (ou seja, imprime uma lista delimitada (NÃO são permitidas duplicatas)); contar; count_distinct (ou seja, uma contagem dos valores únicos na coluna). Padrão: soma. Por exemplo: -c 5,4,6 -o sum,mean,count - dará a média da coluna 4, a soma da coluna 5 e a contagem da coluna 6. A ordem das colunas de saída corresponderá à ordem fornecida no comando.
+
+#### BEDTools intersect
+Identifica se em dois conjuntos existe alguma da característica “sobreposta” ou não. Isso é conhecido como interseção de recursos e permite rastrear sobreposições entre dois conjuntos de características genômicas. Além disso, permite ter um controle preciso de como os cruzamentos são informados. Permite como entrada arquivos nos formatos BED, GFF, VCF e BAM.
+
+![](https://bedtools.readthedocs.io/en/latest/_images/intersect-glyph.png)
+
+
+
+
+
 
 
 
