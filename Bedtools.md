@@ -46,7 +46,7 @@ Via conda:
 
 ## 3. Exemplos de uso 
 
-#### BEDTools sort
+#### 3.1 BEDTools sort
 
 Classifica um arquivo por cromossomo e/ou outros critérios do bedtools sort. Por padrão, classifica um arquivo BED por cromossomo e, em seguida, pela posição inicial em ordem crescente. 
 
@@ -65,7 +65,7 @@ chr1 800 1000
 ```
 Linha de comando:  ```bedtools sort -i <file.bed> > <output_file.sort.bed>```, onde a flag _-i_ significada a entrada no formato BED.
 
-#### BEDTools getfasta
+#### 3.2 BEDTools getfasta
 Extrai sequências de um arquivo FASTA para cada um dos intervalos definidos em um arquivo BED/GFF/VCF. Por padrão, o cabeçalho FASTA para cada sequência extraída será formatado da seguinte maneira: “<crom>: <início> - <end>”.
 
 ![](https://bedtools.readthedocs.io/en/latest/_images/getfasta-glyph.png)
@@ -101,7 +101,7 @@ _-s_: Considerar a fita. Padrão: as informações da fita são ignoradas.
 
 _-fo_: Saída no formato FASTA.
 
-#### BEDTools complemente
+#### 3.3 BEDTools complemente
 Retorna todos os intervalos em um genoma que não são cobertos por pelo menos um intervalo no arquivo de entrada BED/GFF/VCF e assim gera os arquivos com as regiões intergênicas.
 
 ![](https://bedtools.readthedocs.io/en/latest/_images/complement-glyph.png)
@@ -130,7 +130,7 @@ _-i_: Entrada no formato BED/GFF/VCF.
 
 _-g_: Arquivo contendo a quantidade de sequência de cada header (exemplo: chr1\t593)
 
-#### BEDTools merge
+#### 3.4 BEDTools merge
 Combina regiões sobrepostas ou com intervalos determinados pelo usuário.
 
 ![](https://bedtools.readthedocs.io/en/latest/_images/merge-glyph.png)
@@ -158,7 +158,7 @@ _-c_: Especificar as colunas do arquivo de entrada para operar (consulte a opç�
 
 _-o_: Especifique a operação que deve ser aplicada -c. Operações válidas: soma; mínimo; máximo; absmin; absma;, média mediana; recolher (ou seja, imprimir uma lista delimitada (duplicatas permitidas)); distinto (ou seja, imprime uma lista delimitada (NÃO são permitidas duplicatas)); contar; count_distinct (ou seja, uma contagem dos valores únicos na coluna). Padrão: soma. Por exemplo: -c 5,4,6 -o sum,mean,count - dará a média da coluna 4, a soma da coluna 5 e a contagem da coluna 6. A ordem das colunas de saída corresponderá à ordem fornecida no comando.
 
-#### BEDTools intersect
+#### 3.5 BEDTools intersect
 Identifica se em dois conjuntos existe alguma da característica “sobreposta” ou não. Isso é conhecido como interseção de recursos e permite rastrear sobreposições entre dois conjuntos de características genômicas. Além disso, permite ter um controle preciso de como os cruzamentos são informados. Permite como entrada arquivos nos formatos BED, GFF, VCF e BAM.
 
 ![](https://bedtools.readthedocs.io/en/latest/_images/intersect-glyph.png)
@@ -190,7 +190,7 @@ Verificar anotações únicas da query (em B):
 
 Para mais opções: bedtools intersect --help
 
-#### BEDTools coverage
+#### 3.6 BEDTools coverage
 A ferramenta calcula a profundidade e a amplitude da cobertura dos recursos do arquivo B nos recursos do arquivo A. Uma vantagem que oferece é que ele não apenas conta o número de recursos que se sobrepõem a um intervalo no arquivo A, mas também calcula a fração de bases no intervalo em A que foram sobrepostas por um ou mais recursos.
 
 ```
@@ -229,14 +229,14 @@ Linha de comando: ```bedtools coverage -a <fileA.bed> -b <fileB.bed > <output_fi
 
 -b: Entrada no formato BED/GFF/VCF/BAM.
 
-#### BEDTools bamtobed
+#### 3.7 BEDTools bamtobed
 Converta alinhamentos BAM para o formato BED
 
 Linha de comando: ```bedtools bamtobed -i <file.bam> > <file.bed>```, onde:
 
 -i: Entrada no formato BAM.
 
-#### BEDTools bamtofastq
+#### 3.8 BEDTools bamtofastq
 Converte arquivos no formato BAM para o formato FASTQ
 
 Linha de comando: ```bedtools bamtofastq -i <file.bam> -fq <file.fastq>```, onde:
@@ -245,7 +245,7 @@ Linha de comando: ```bedtools bamtofastq -i <file.bam> -fq <file.fastq>```, onde
 
 -fq: Saída no formato FASTQ.
 
-#### BEDTools bamtofastq
+#### 3.9 BEDTools bamtofastq
 Converte recursos em um arquivo no formato BAM. Isso é útil como um meio eficiente de armazenar grandes anotações do genoma em um formato compacto e indexado para fins de visualização.
 
 Linha de comando: ```bedtools bedToBam -i <file.bed> -g <genoma.fasta> > <output_file.bam>```, onde:
