@@ -46,3 +46,23 @@ Via conda:
 
 ## 3. Exemplos de uso 
 
+#### BEDTools sort
+
+Classifica um arquivo por cromossomo e/ou outros critérios do bedtools sort. Por padrão, classifica um arquivo BED por cromossomo e, em seguida, pela posição inicial em ordem crescente. 
+
+```
+cat A.bed
+chr1 800 1000
+chr1 80  180
+chr1 1   10
+chr1 750 10000
+
+sortBed -i A.bed
+chr1 1   10
+chr1 80  180
+chr1 750 10000
+chr1 800 1000
+```
+Linha de comando:  ```bedtools sort -i <file.bed> > <output_file.sort.bed>```, onde a flag _-i_ significada a entrada no formato BED.
+
+
