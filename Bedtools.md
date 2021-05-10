@@ -259,10 +259,11 @@ Para mais opções do BEDTools: https://bedtools.readthedocs.io/en/latest/conten
 
 ## Citação
 
+Quinlan, Aaron R., and Ira M. Hall. "BEDTools: a flexible suite of utilities for comparing genomic features." Bioinformatics 26.6 (2010): 841-842.
+
 ## Agradecimentos
 
-
-
+Agradeço a pesquisadora Mayla Abrahim Costa - FIOCRUZ (lattes:  http://lattes.cnpq.br/4202137163257102) pela ajuda no desenvolvimento do conteúdo. 
 
 
 
