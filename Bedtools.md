@@ -65,4 +65,29 @@ chr1 800 1000
 ```
 Linha de comando:  ```bedtools sort -i <file.bed> > <output_file.sort.bed>```, onde a flag _-i_ significada a entrada no formato BED.
 
+#### BEDTools getfasta
+Extrai sequências de um arquivo FASTA para cada um dos intervalos definidos em um arquivo BED/GFF/VCF. Por padrão, o cabeçalho FASTA para cada sequência extraída será formatado da seguinte maneira: “<crom>: <início> - <end>”.
+
+Vamos ao exemplo:
+```bash
+$ cat test.fa
+>chr1
+AAAAAAAACCCCCCCCCCCCCGCTACTGGGGGGGGGGGGGGGGGG
+
+$ cat test.bed
+chr1 5 10
+
+$ bedtools getfasta -fi test.fa -bed test.bed
+>chr1:5-10
+AAACC
+
+# optionally write to an output file
+$ bedtools getfasta -fi test.fa -bed test.bed -fo test.fa.out
+
+$ cat test.fa.out
+>chr1:5-10
+AAACC
+```
+
+
 
