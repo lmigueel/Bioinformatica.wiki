@@ -50,7 +50,7 @@ fastq-dump -h
 
 Vamos testar primeiro para um dataset de RNA-Seq de uma fermentação 1G típica industrial após 4 horas. Ele pode ser encontrado aqui: https://www.ncbi.nlm.nih.gov/sra/SRX174768[accn]
 
-* Download do dado da biblioteca single-end:
+### 4.1 Download do dado da biblioteca single-end:
 
 ```bash
 fastq-dump -A SRR535787`   ou   `fastq-dump --gzip -A SRR535787
@@ -60,7 +60,7 @@ As saídas serão:
 
 `SRR535787.fastq`   ou   `SRR535787.fastq.gz`
 
-Ou você pode acessar o link do SRA e, posteriormente, acessar a aba "Data access". Nela você terá um link do cloud do SRA. Você executa o download do dado e faz um dump nele. ** NÃO RECOMENDADO PELO ITEM 3**. Como, por exemplo:
+Ou você pode acessar o link do SRA e, posteriormente, acessar a aba "Data access". Nela você terá um link do cloud do SRA. Você executa o download do dado e faz um dump nele. **NÃO RECOMENDADO PELO ITEM 3**. Como, por exemplo:
 
 `wget https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos1/sra-pub-run-5/SRR535787/SRR535787.2`
 
@@ -79,7 +79,7 @@ fasterq-dump SRR535787
 ```
 
 
-* Download do dado da biblioteca paired-end:
+### 4.2 Download do dado da biblioteca paired-end:
 
 Vamos adotar um dataset de um projeto intitulado "Descoberta de RNAs quiméricos cis-spliced entre genes adjacentes em células da próstata humana". Os dados de expressão dos genes tratado _versus_ controle são paired-end. Acesse o projeto em: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA268024.
 
