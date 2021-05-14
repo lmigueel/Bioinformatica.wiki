@@ -66,7 +66,7 @@ Ou você pode acessar o link do SRA e, posteriormente, acessar a aba "Data acces
 
 `fastq-dump -A SRR535787.2`
 
-** Usaremos o prefetch (baixado do link do repositório): **
+**Usaremos o prefetch (baixado do link do repositório):**
 
 ```bash
 prefetch SRR535787
