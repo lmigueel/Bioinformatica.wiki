@@ -53,7 +53,7 @@ Vamos testar primeiro para um dataset de RNA-Seq de uma fermentação 1G típica
 ### 4.1 Download do dado da biblioteca single-end:
 
 ```bash
-fastq-dump -A SRR535787`   ou   `fastq-dump --gzip -A SRR535787
+fastq-dump -A SRR535787`   ou   fastq-dump --gzip -A SRR535787
 ```
 
 As saídas serão:
@@ -95,7 +95,7 @@ Os arquivos de saída _1 e _2 serão:
 
 Ao final, após extraí-lo com o _gzip_, você pode verificar o arquivo com o famoso _less_, caso esteja utilizando alguma distribuição Linux:
 
-```
+```bash
 @SRR1657561.1 HWI-ST619:262:C19V8ACXX:4:1101:1974:1974 length=50
 
 AGGGANNNNCCTAGCCNGGTCTCCTGGGAAAGGGAGATGTCAGGATGTTG
@@ -111,7 +111,7 @@ CGACCGNNNAGAAAGGNGGTCTTGATTTGGGGTTGGGGATAGACTGGGGC
 
 Usando o `prefetch` e o `fasterq-dump`:
 
-```
+```bash
 prefetch SRR1657561
 
 fasterq-dump --split-files SRR1657561
@@ -119,4 +119,4 @@ fasterq-dump --split-files SRR1657561
 
 FEITO! o fastq-dump é a principal ferramenta do sra-toolkit. 
 
-MAS, utilizem o prefetch e fastqerq-dump. 
+MAS, utilizem o prefetch e fasterq-dump. 
