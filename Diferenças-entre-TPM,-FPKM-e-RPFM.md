@@ -29,6 +29,48 @@ Quando você usa o TPM, a soma de todos os TPMs em cada amostra é a mesma. Isso
 
 Acesse esse [ótimo video explicativo](https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/) da diferença causada na comparação entre FPKM, RPKM e TPM.
 
+## 2. Conversões
+
+Neste post [AQUI](https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/) existe uma explicação rápida de como converter FPKM para TPM e as fórmulas matemáticas dos cálculos. O script em R, realizado por Harold Pimentel, do mesmo blog citado, está logo abaixo:
+
+```R
+countToTpm <- function(counts, effLen)
+{
+    rate <- log(counts) - log(effLen)
+    denom <- log(sum(exp(rate)))
+    exp(rate - denom + log(1e6))
+}
+ 
+countToFpkm <- function(counts, effLen)
+{
+    N <- sum(counts)
+    exp( log(counts) + log(1e9) - log(effLen) - log(N) )
+}
+ 
+fpkmToTpm <- function(fpkm)
+{
+    exp(log(fpkm) - log(sum(fpkm)) + log(1e6))
+}
+ 
+countToEffCounts <- function(counts, len, effLen)
+{
+    counts * (len / effLen)
+}
+ 
+################################################################################
+# An example
+################################################################################
+cnts <- c(4250, 3300, 200, 1750, 50, 0)
+lens <- c(900, 1020, 2000, 770, 3000, 1777)
+countDf <- data.frame(count = cnts, length = lens)
+ 
+# assume a mean(FLD) = 203.7
+countDf$effLength <- countDf$length - 203.7 + 1
+countDf$tpm <- with(countDf, countToTpm(count, effLength))
+countDf$fpkm <- with(countDf, countToFpkm(count, effLength))
+with(countDf, all.equal(tpm, fpkmToTpm(fpkm)))
+countDf$effCounts <- with(countDf, countToEffCounts(count, length, effLength))
+```
 ## Citação
 
 https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/
