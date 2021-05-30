@@ -46,3 +46,6 @@ Segue as recomendações para um Design Experimental por menos de US$ 20.000:
 * *Número de réplicas:* 8
 * *Custo e tecnologia a partir de:* 2017
 
+## Referências
+
+https://bioinformaticsworkbook.org/experimentalDesign/eD_genericExamples.html#gsc.tab=0
