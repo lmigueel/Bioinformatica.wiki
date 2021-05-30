@@ -34,8 +34,8 @@ HWUSI-EAS100R | significado |
 73 | número do ladrilho dentro da flowcell lane
 941 | 'x' coordenada do cluster dentro do bloco
 1973 | 'y'-coordenada do cluster dentro do bloco
-# 0 | número do índice para uma amostra multiplexada (0 para nenhuma indexação)
-/ 1 | o membro de um par, / 1 ou / 2 (apenas reads paired-end)
+#0 | número do índice para uma amostra multiplexada (0 para nenhuma indexação)
+/1 | o membro de um par, / 1 ou / 2 (apenas reads paired-end)
 
 ## 4. Qualidade
 
