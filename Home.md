@@ -60,4 +60,4 @@ Menu de pipelines e dicas:
 
 [29. Desenho experimental: custo e exemplo](https://github.com/lmigueel/Bioinformatica/wiki/Desenho-experimental:-custo-e-exemplo)
 
-[30. O que são: Reads, Contigs, Scaffolds e Cromossomos](https://github.com/lmigueel/Bioinformatica/wiki/O-que-%C3%A9:-Reads,-Contigs,-Scaffolds-e-Cromossomos)
+[30. O que são: Reads, Contigs, Scaffolds e Cromossomos](https://github.com/lmigueel/Bioinformatica/wiki/O-que-s%C3%A3o:-Reads,-Contigs,-Scaffolds-e-Cromossomos)
