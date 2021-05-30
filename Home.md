@@ -61,3 +61,5 @@ Menu de pipelines e dicas:
 [29. Desenho experimental: custo e exemplo](https://github.com/lmigueel/Bioinformatica/wiki/Desenho-experimental:-custo-e-exemplo)
 
 [30. O que são: Reads, Contigs, Scaffolds e Cromossomos](https://github.com/lmigueel/Bioinformatica/wiki/O-que-s%C3%A3o:-Reads,-Contigs,-Scaffolds-e-Cromossomos)
+
+[31. Formato FASTQ](https://github.com/lmigueel/Bioinformatica/wiki/Formato-FASTQ)
