@@ -57,3 +57,5 @@ Menu de pipelines e dicas:
 [27. Bedtools](https://github.com/lmigueel/Bioinformatica/wiki/Bedtools)
 
 [28. Tecnologia de sequenciamento: Illumina, PacBio e Nanopore](https://github.com/lmigueel/Bioinformatica/wiki/Tecnologia-de-Sequenciamento:-Illumina,-Pacbio-e-Nanopore)
+
+[29. Desenho experimental: custo e exemplo](https://github.com/lmigueel/Bioinformatica/wiki/Desenho-experimental:-custo-e-exemplo)
