@@ -55,3 +55,5 @@ Menu de pipelines e dicas:
 [26. Ajuste de valores p (p-values) (no R)](https://github.com/lmigueel/Bioinformatica/wiki/Ajuste-de-valores--p-(pvalues)-(no-R))
 
 [27. Bedtools](https://github.com/lmigueel/Bioinformatica/wiki/Bedtools)
+
+[28. Tecnologia de sequenciamento: Illumina, PacBio e Nanopore](https://github.com/lmigueel/Bioinformatica/wiki/Tecnologia-de-Sequenciamento:-Illumina,-Pacbio-e-Nanopore)
