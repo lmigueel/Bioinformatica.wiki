@@ -47,7 +47,6 @@ Primeiro, carregue todas as bibliotecas R que serão usadas para as análises de
 
 ```R
 library(limma)
-library(sleuth)
 library(edgeR)
 library(sleuth)
 ```
