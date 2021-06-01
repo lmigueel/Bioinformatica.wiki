@@ -9,11 +9,18 @@ Acesse o manual do sleuth [aqui](https://pachterlab.github.io/sleuth/manual).
 
 ## 2. Instalação
 
-O sleuth é um pacote em R, logo precisa de alguns pacotes complementares:
+O sleuth é um pacote em R, logo precisa de alguns pacotes complementares. Observe a versão do seu R para a instalação do pacote _rhdf5_.
 
 ```R
+#versoes antigas usando o BiocLite
 source("http://bioconductor.org/biocLite.R")
 biocLite("rhdf5")
+
+#Versoes novas R > 3.8
+#if (!requireNamespace("BiocManager", quietly = TRUE))
+#    install.packages("BiocManager")
+#BiocManager::install(version = "3.13")  #ou 3.12
+#BiocManager::install("rhdf5")
 
 install.packages("devtools")
 
