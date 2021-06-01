@@ -70,19 +70,20 @@ paths <- list(paste(base_dir,"/sleuth/SRR9696658",sep=""),
 names(paths) <- sample_id
 ```
 
-Agora precisamos criar o arquivo de amostras, que criará dois modelos e os comparará: (1) Modelo base, que não depende do tratamento; (2) Modelo base que depende do tratamento. Assim, o sleuth verificará quais genes se alteram devido a inserção do tratamento. Abaixo está o arquivo _amostras.txt_. 
+Agora precisamos criar o arquivo de amostras, que criará dois modelos e os comparará: (1) Modelo base, que não depende do tratamento; (2) Modelo base que depende do tratamento. Assim, o sleuth verificará quais genes se alteram devido a inserção do tratamento. Abaixo está o arquivo _amostras.txt_ que está dentro do _base\_dir_, caso contrário altere a primeira linha do código abaixo: 
 
    sample	|condition	|reps
 ----|----|----|
 SRR9696658	|Controle	|1       
-SRR9696662	|Controle	|1
-SRR9696666	|Controle	|1
-SRR9696660	|Tratado	|        2
+SRR9696662	|Controle	|2
+SRR9696666	|Controle	|3
+SRR9696660	|Tratado	|        1
 SRR9696664	|Tratado	|        2
-SRR9696668	|Tratado	|        2
+SRR9696668	|Tratado	|        3
 
 ```R
 s2c <- read.table(file.path(base_dir, "amostras.txt"), header = TRUE, stringsAsFactors=FALSE)
+#s2c <- read.table(file.path(paste(base_dir,"/sleuth/",sep=""), "amostras.txt"), header = TRUE, stringsAsFactors=FALSE)
 s2c <- dplyr::select(s2c, sample = sample, condition, reps)
 s2c <- dplyr::mutate(s2c, path = paths)
 s2c
