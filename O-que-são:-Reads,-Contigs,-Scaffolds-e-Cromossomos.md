@@ -10,7 +10,7 @@ Imagem retirada da Wikipedia onde mais informações sobre nucleotídeos também
 
 ### O que é uma read?
 
-Uma read é uma sequência de bases nitrogenadas. Aqui está um exemplo de uma leitura com 50 bases de comprimento. 
+Um read é uma sequência de bases nitrogenadas. Aqui está um exemplo de um read com 50 bases de comprimento. 
 ```
 TTAACCTTGGTTTTGAACTTGAACACTTAGGGGATTGAAGATTCAACAACCCTAAAGCTTGGGGTAAAAC
 ```
@@ -27,7 +27,7 @@ Read               GGTTACGAAATCG
 Contig  TTTCATCTAGCGGTTACGAAATCG
 ```
 
-A última linha é o consenso das reads alinhadas. Chamamos essa sequência de contig consenso.
+A última linha é o consenso das reads alinhados. Chamamos essa sequência de contig consenso.
 
 ### O que é um scaffold?
 
@@ -43,5 +43,5 @@ Na linha acima
 
 ### O que é um cromossomo?
 
-Os cromossomos são as maiores moléculas de DNA em uma célula. Os scaffolds podem ser ordenados e orientados usando um mapa genético ou dados Hi-C em grupos de ligação ou cromossomos. O objetivo final de um projeto de montagem de genoma é reunir leituras em cromossomos em fases que representam um indivíduo real. A maioria dos conjuntos cromossômicos produzidos hoje não possuem fases ou podem representar vários indivíduos.
+Os cromossomos são as maiores moléculas de DNA em uma célula. Os scaffolds podem ser ordenados e orientados usando um mapa genético ou dados Hi-C em grupos de ligação ou cromossomos. O objetivo final de um projeto de montagem de genoma é alocar os reads em cromossomos que representem um indivíduo real. A maioria dos conjuntos cromossômicos produzidos hoje não possuem fases ou podem representar vários indivíduos.
 
