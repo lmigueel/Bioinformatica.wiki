@@ -63,10 +63,13 @@ colors = ['r', 'r','r','b','b','b']
 
 legend_dict = { 'A' : 'red', 'B' : 'blue' }
 
+pc1_var = round(pca.explained_variance_ratio_[0]*100,2)
+pc2_var = round(pca.explained_variance_ratio_[1]*100,2)
+
 fig = plt.figure(figsize=(18,18))
 ax = fig.add_axes([0.1,0.1,0.8,0.8])
-ax.set_xlabel('Principal Component 1', fontsize = 15)
-ax.set_ylabel('Principal Component 2', fontsize = 15)
+ax.set_xlabel('Principal Component 1 ('+str(pc1_var)+'%)', fontsize = 15)
+ax.set_ylabel('Principal Component 2 ('+str(pc2_var)+'%)', fontsize = 15)
 
 patchList = []
 for key in legend_dict:
