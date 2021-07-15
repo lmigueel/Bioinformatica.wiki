@@ -18,7 +18,7 @@ A segunda tecnologia chave usada para obter interações é a identificação de
 
 Os procedimentos experimentais de detecção de interações proteína-proteína são complementados por abordagens computacionais. Os métodos computacionais exploram uma variedade de técnicas que podem ser divididas em três categorias: abordagens baseadas na evolução, métodos estatísticos e técnicas de aprendizado de máquina. Abordagens baseadas na evolução para prever interações de proteínas normalmente exploram a ideia de que proteínas que interagem estão sujeitas a restrições evolutivas comuns. Essas restrições podem impactar a organização espacial dos genes que interagem no genoma, a posição na rede de interação proteína-proteína ou a sequência de aminoácidos. Embora algumas dessas abordagens sejam projetadas para prever interações físicas, muitas não tentam distinguir as interações físicas das funcionais, pois os dois tipos de interação podem estar sujeitos a restrições evolutivas semelhantes. 
 
-## 3.1. Previsão de interação dos padrões de genes em genomas. 
+## 3.1. Predição de interação dos padrões de genes em genomas. 
 
 ### 3.1.1. Fusão de genes 
 
