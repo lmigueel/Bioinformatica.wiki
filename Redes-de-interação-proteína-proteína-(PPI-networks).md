@@ -1,6 +1,6 @@
 # 1. Sobre
 
-Tudo começa quando começaram os estudos em grafos. Estabelecer relações entre objetos sempre foi de maneira bem complexa, mas sempre aproximamos estas relações para um grafo, e na biologia não é diferente. Quando aplicamos o conceito de redes em biologia, essa rede é chamada de ** rede biológica**. Existem inúmeros tipos de redes biológicas, mas aqui, por hoje, iremos abordar o estudo do interactoma e as interações entre proteínas. 
+Tudo começa quando começaram os estudos em grafos. Estabelecer relações entre objetos sempre foi de maneira bem complexa, mas sempre aproximamos estas relações para um grafo, e na biologia não é diferente. Quando aplicamos o conceito de redes em biologia, essa rede é chamada de **rede biológica**. Existem inúmeros tipos de redes biológicas, mas aqui, por hoje, iremos abordar o estudo do interactoma e as interações entre proteínas. 
 
 Uma rede do interactoma refere todas as interações da proteína-proteína que ocorrem dentro de uma célula. A visualização da rede biológica é aproximada para um grafo, onde os nós são as proteínas, e a aresta entre elas determina se existe uma interação entre elas. Com as designações feitas, análises podem ser feitas. Por exemplo, o programa Cytoscape emergiu como uma das principais ferramentas para visualização e análise de redes. Também permite o desenvolvimento de ferramentas de terceiros (plugins) que aproveitam sua funcionalidade. Vide caso abaixo de uma possível rede biológica:
 
@@ -43,7 +43,7 @@ Partindo do pressuposto de que as proteínas do mesmo complexo de proteínas sã
 
 Caso você tenha uma lista de proteínas, você pode buscar os parceiros de interação entre elas. Existem alguns bancos de dados de proteína-proteína, e os mais clássicos são: 
 
-* [STRING](https://string-db.org/):  É o banco que mais utilizo. Nele você entra com a lista de proteínas e consegue modificar os parâmetros das interações. Você pode deixar quais parâmetros de predição da interação deseja. Minha dica é: *deixe o score interaction em 0.9 (high confident)*, assim, você tem interações mais fidedignas. 
+* [STRING](https://string-db.org/):  É o banco que mais utilizo. Nele você entra com a lista de proteínas e consegue modificar os parâmetros das interações. Você pode deixar quais parâmetros de predição da interação deseja. Minha dica é: **deixe o score interaction em 0.9 (high confident)**, assim, você tem interações mais fidedignas. 
 
 * [BIOGRID](https://thebiogrid.org/): Muito útil. Tem dados muito bons e de muitos organismos. Recomendo demais.
 
