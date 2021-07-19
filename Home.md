@@ -69,3 +69,5 @@ Menu de pipelines e dicas:
 [33. Mapeamento com Hisat2](https://github.com/lmigueel/Bioinformatica/wiki/Mapenando-reads---HISAT2)
 
 [34. MultiQC - relatório de ferramentas de Bioinformática](https://github.com/lmigueel/Bioinformatica/wiki/MultiQC---rel%C3%A1torio-de-dados-de-ferramentas-de-Bioinform%C3%A1tica)
+
+[35. Enriquecimento GO - definição e ferramentas](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-GO---defini%C3%A7%C3%A3o-e-ferramentas)
