@@ -68,3 +68,4 @@ Ferramenta baseada na web para enriquecimento GO: [Gorilla](http://cbl-gorilla.c
 
 Ferramenta baseada na web para enriquecimento de pathways/GO: [Enrichr](https://maayanlab.cloud/Enrichr/) e [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp).
 
+veja o nosso post sobre o GSEA [AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Gene-Set-Enrichment-Analysis-(GSEA)).
