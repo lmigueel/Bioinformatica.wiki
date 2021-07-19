@@ -14,6 +14,8 @@ Os termos GO são hierárquicos, consistindo em termos GO pai mais amplos e term
 
 Os processos GO podem ser encontrados [AQUI](http://geneontology.org/).
 
+![logo](http://geneontology.org/assets/go-logo.large.png)
+
 ### 2. **O QUE É ENRIQUECIMENTO DE GO?**
 
 O enriquecimento GO é uma forma de resumir as FUNÇÕES E TIPOS de genes que são expressos diferencialmente. 
