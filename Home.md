@@ -65,3 +65,5 @@ Menu de pipelines e dicas:
 [31. Formato FASTQ](https://github.com/lmigueel/Bioinformatica/wiki/Formato-FASTQ)
 
 [32. Redes de interação proteína-proteína (PPI networks)](https://github.com/lmigueel/Bioinformatica/wiki/Redes-de-intera%C3%A7%C3%A3o-prote%C3%ADna-prote%C3%ADna-(PPI-networks))
+
+[33. Mapeamento com Hisat2](https://github.com/lmigueel/Bioinformatica/wiki/Mapenando-reads---HISAT2)
