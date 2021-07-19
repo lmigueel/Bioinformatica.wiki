@@ -67,3 +67,5 @@ Menu de pipelines e dicas:
 [32. Redes de interação proteína-proteína (PPI networks)](https://github.com/lmigueel/Bioinformatica/wiki/Redes-de-intera%C3%A7%C3%A3o-prote%C3%ADna-prote%C3%ADna-(PPI-networks))
 
 [33. Mapeamento com Hisat2](https://github.com/lmigueel/Bioinformatica/wiki/Mapenando-reads---HISAT2)
+
+[34. MultiQC - relatório de ferramentas de Bioinformática](https://github.com/lmigueel/Bioinformatica/wiki/MultiQC---rel%C3%A1torio-de-dados-de-ferramentas-de-Bioinform%C3%A1tica)
