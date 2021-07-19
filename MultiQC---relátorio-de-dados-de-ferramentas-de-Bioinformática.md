@@ -8,6 +8,8 @@ Se você fornecer um caminho, o multiqc irá procurar por arquivos de log nas 11
 
 Acesse eu github [AQUI](https://github.com/ewels/MultiQC).
 
+Acesse o site oficial [AQUI](https://multiqc.info/).
+
 ## 2. Instalação
 
 Pip:
