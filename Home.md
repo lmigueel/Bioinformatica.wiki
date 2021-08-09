@@ -71,3 +71,5 @@ Menu de pipelines e dicas:
 [34. MultiQC - relatório de ferramentas de Bioinformática](https://github.com/lmigueel/Bioinformatica/wiki/MultiQC---rel%C3%A1torio-de-dados-de-ferramentas-de-Bioinform%C3%A1tica)
 
 [35. Enriquecimento GO - definição e ferramentas](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-GO---defini%C3%A7%C3%A3o-e-ferramentas)
+
+[36. Calculo de frequencia de códons de uma sequência no formato fasta com CodonW](https://github.com/lmigueel/Bioinformatica/wiki/Calculo-de-frequencia-de-c%C3%B3dons-de-uma-sequ%C3%AAncia-no-formato-fasta-com-CodonW)
