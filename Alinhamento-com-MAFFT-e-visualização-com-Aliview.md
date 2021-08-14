@@ -1,7 +1,12 @@
 # 1. Sobre
 
+Um alinhamento múltiplo de sequências é um alinhamento de três ou mais sequências biológicas, geralmente proteínas, DNA ou RNA. De modo geral, assume-se que o conjunto de sequências de consulta que se coloca como entrada (conjunto problema) tem uma relação evolutiva pela qual compartilham uma linhagem e descendem de um ancestral comum.
 
+O alinhamento de várias sequências é uma parte essencial de todos os fluxos de trabalho de filogenética. Ele também é utilizado para comparar possíveis modificações genéticas entre cepas de um vírus, como o SARS-Cov-2. É a etapa essencial para determinar novas variantes e criar estudos evolutivos.
 
+MAFFT (Multiple Alignment using Fast Fourier Transform) é um programa de alinhamento de múltiplas sequências publicado em 2002. Ele pode ser usado para realizar o alinhamento de sequências de RNA. Os coronavírus são, por exemplo, vírus com um RNA de fita simples envolto em uma casca derivada das membranas celulares do hospedeiro. Detalhes sobre o algoritmo usado no MAFFT podem ser encontrados [AQUI](https://mafft.cbrc.jp/alignment/software/algorithms/algorithms.html).
+
+aliView é mais um visualizador e editor de alinhamento, mas este é provavelmente um dos mais rápidos e intuitivos de usar. Além disso, as cores são bem aplicadas.
 
 # 2. Instalação 
 
