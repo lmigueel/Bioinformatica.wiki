@@ -62,6 +62,42 @@ cusort.coa
 Contém o uso \do códon de cada gene, classificado pela coordenada do gene no eixo principal. Essas informações são usadas para gerar a tabela em hilo.coa.
 ```
 
+### 4.1 Exemplo de saída
+
+```
+3417 codons in gb:HQ234500|Orga (used Universal Genetic code)
+
+Phe UUU   45 0.94 Ser UCU   28 0.80 Tyr UAU   32 0.73 Cys UGU   29 0.92
+    UUC   51 1.06     UCC   36 1.03     UAC   56 1.27     UGC   34 1.08
+Leu UUA   19 0.37     UCA   55 1.57 TER UAA    0 0.00 TER UGA    0 0.00
+    UUG   62 1.20     UCG   13 0.37     UAG    0 0.00 Trp UGG   93 1.00
+
+    CUU   42 0.81 Pro CCU   24 0.68 His CAU   33 0.87 Arg CGU   17 0.47
+    CUC   48 0.93     CCC   41 1.15     CAC   43 1.13     CGC   21 0.58
+    CUA   37 0.71     CCA   61 1.72 Gln CAA   43 1.12     CGA    9 0.25
+    CUG  103 1.99     CCG   16 0.45     CAG   34 0.88     CGG   20 0.55
+
+Ile AUU   52 0.90 Thr ACU   59 1.04 Asn AAU   34 0.66 Ser AGU   32 0.91
+    AUC   64 1.11     ACC   61 1.08     AAC   69 1.34     AGC   46 1.31
+    AUA   57 0.99     ACA   80 1.42 Lys AAA   82 0.87 Arg AGA   86 2.37
+Met AUG  127 1.00     ACG   26 0.46     AAG  106 1.13     AGG   65 1.79
+
+Val GUU   57 0.85 Ala GCU   86 1.22 Asp GAU   77 0.99 Gly GGU   43 0.56
+    GUC   76 1.14     GCC   87 1.23     GAC   79 1.01     GGC   50 0.65
+    GUA   23 0.34     GCA   76 1.07 Glu GAA  101 0.93     GGA  129 1.68
+    GUG  111 1.66     GCG   34 0.48     GAG  116 1.07     GGG   85 1.11
+```
+
+* 3417 é o número total de códons que consta na sequência avaliada.
+
+* gb:HQ234500 é o ID da sequencia
+
+* Phe, Leu são os aminoácidos.
+
+* UUU, UUC etc são os códons
+
+* Utilizando como exemplo o códon UUU temos 45 como a frequência absoluta e 0.94 a frequência relativa.
+
 # 5. Referências 
 
 [1] Liu, Y. (2020). A code within the genetic code: codon usage regulates co-translational protein folding. Cell Communication and Signaling, 18(1), 1-9.
