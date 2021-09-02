@@ -5,6 +5,7 @@ O pacote topGO fornece ferramentas para testar os termos GO enquanto leva em con
 Uma das principais vantagens do topGO é a estrutura de teste de conjunto de genes unificado que oferece. Além de fornecer um conjunto de funções fáceis de usar para realizar a análise de enriquecimento GO, também permite ao usuário implementar facilmente novos testes estatísticos ou novos algoritmos que lidam com a estrutura gráfica do GO. Este framework unificado também facilita a comparação entre diferentes metodologias de enriquecimento GO. Há uma série de estatísticas de teste e algoritmos lidando com o grafo GO estruturado pronto para usar no topGO. A Tabela 1 apresenta a tabela de compatibilidade entre as estatísticas do teste e os métodos do gráfico GO.
 
 Tabela 1. Algoritmos suportados pelo GO
+
 algol| fisher| ks | t | globaltest | sum |
 ----|----|----|----|----|----|
 classic | ✓ | ✓ | ✓ | ✓ | ✓ |
