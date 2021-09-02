@@ -75,3 +75,5 @@ Menu de pipelines e dicas:
 [36. Calculo de frequencia de códons de uma sequência no formato fasta com CodonW](https://github.com/lmigueel/Bioinformatica/wiki/Calculo-de-frequencia-de-c%C3%B3dons-de-uma-sequ%C3%AAncia-no-formato-fasta-com-CodonW)
 
 [37. Alinhamento com MAFFT e visualização com AliView](https://github.com/lmigueel/Bioinformatica/wiki/Alinhamento-com-MAFFT-e-visualiza%C3%A7%C3%A3o-com-Aliview)
+
+[38. Enriquecimento de vias KEGG com clusterProfiler](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-de-vias-KEGG--com--ClusterProfiler)
