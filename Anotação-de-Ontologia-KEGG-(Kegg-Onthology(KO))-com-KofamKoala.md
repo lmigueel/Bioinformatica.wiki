@@ -4,7 +4,7 @@ KofamKOALA atribui K números aos dados de sequência do usuário por HMMER/HMMS
 
 Você basicamente precisa das suas sequências de proteínas em um arquivo .fasta. 
 
-Você pode executar o KofamKoala online (Acesse [AQUI](https://www.genome.jp/tools/kofamkoala/). Mas eu ensinarei a rodá-lo em linha de comando. 
+Você pode executar o KofamKoala online (Acesse [AQUI](https://www.genome.jp/tools/kofamkoala/)). Mas eu ensinarei a rodá-lo em linha de comando. 
 
 # 2. Instalação
 
