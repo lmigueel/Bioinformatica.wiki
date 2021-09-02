@@ -96,7 +96,7 @@ Para executar o kofamscan basta:
 ./exec_annotation -o anotacao_kofam_projetoX.txt proteinas_projetoX.faa
 ```
 
-A saída terá o nome da proteína e a Ontologia de KEGG (Kegg Onthology (KO)). Esse processo é muito usado em metatranscriptômica, para ver a coleção de KOs presentea nas amostras.
+A saída terá o nome da proteína e a Ortologia KEGG (Kegg Orthology (KO)). Esse processo é muito usado em metatranscriptômica, para ver a coleção de KOs presentea nas amostras.
 
 ```bash
 # gene name                     KO     thrshld  score   E-value KO definition
