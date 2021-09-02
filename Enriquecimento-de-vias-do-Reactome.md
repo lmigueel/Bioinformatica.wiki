@@ -15,11 +15,11 @@ BiocManager::install("ReactomePA")
 
 # 3. Organismos com suporte
 
-Atualmente o ReactomePA suporta vários organismos modelo, incluindo ‘celegans,’ ‘fly,’ ‘human,’ ‘mouse,’ ‘rat,’ ‘yeast’ and ‘zebrafish.’ O ID do gene de entrada deve ser o Entrez gene ID. Recomendo o uso de clusterProfiler::bitr () para converter IDs biológicos.
+Atualmente o ReactomePA suporta vários organismos modelo, incluindo 'celegans', 'fly', 'human', 'mouse', 'rat', 'yeast' and 'zebrafish'. O ID do gene de entrada deve ser o Entrez gene ID. Recomendo o uso de ```clusterProfiler::bitr()``` para converter IDs biológicos.
 
 # 4. Análise de enriquecimento de vias Reactome
 
-A análise de enriquecimento é uma abordagem amplamente usada para identificar temas biológicos. O ReactomePA implementou o enrichPathway() que usa o modelo hipergeométrico para avaliar se o número de genes selecionados associados a uma via do reactoma é maior do que o esperado. Lembrando que ele aceita poucos organismos ainda. Vou exemplificar com Entrez de humanos.
+A análise de enriquecimento é uma abordagem amplamente usada para identificar temas biológicos. O ReactomePA implementou o enrichPathway() que usa o modelo hipergeométrico para avaliar se o número de genes selecionados associados a uma via do Reactome é maior do que o esperado. Lembrando que ele aceita poucos organismos ainda. Vou exemplificar com Entrez de humanos.
 
 ```R
 library(ReactomePA)
@@ -48,6 +48,6 @@ viewPathway("E2F mediated regulation of DNA replication",
 
 # Bibliografia
 
-As mais diversas análises com o ReactomePA você pode executar acessandoo manual, que é super bem feito. 
+As mais diversas análises com o ReactomePA você pode executar acessando manual, que é super bem feito. 
 
 Acesse [AQUI](https://guangchuangyu.github.io/software/ReactomePA/)
