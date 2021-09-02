@@ -79,3 +79,5 @@ Menu de pipelines e dicas:
 [38. Enriquecimento de vias KEGG com clusterProfiler](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-de-vias-KEGG--com--clusterProfiler)
 
 [39. Enriquecimento de vias do Reactome](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-de-vias-do-Reactome)
+
+[40. Anotação de Ontologia Kegg (Kegg Onthology(KO)) com KofamKoala](https://github.com/lmigueel/Bioinformatica/wiki/Anota%C3%A7%C3%A3o-de-Ontologia-KEGG-(Kegg-Onthology(KO))-com-KofamKoala)
