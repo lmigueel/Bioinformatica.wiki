@@ -77,3 +77,5 @@ Menu de pipelines e dicas:
 [37. Alinhamento com MAFFT e visualização com AliView](https://github.com/lmigueel/Bioinformatica/wiki/Alinhamento-com-MAFFT-e-visualiza%C3%A7%C3%A3o-com-Aliview)
 
 [38. Enriquecimento de vias KEGG com clusterProfiler](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-de-vias-KEGG--com--clusterProfiler)
+
+[39. Enriquecimento de vias do Reactome](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-de-vias-do-Reactome)
