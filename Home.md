@@ -81,3 +81,5 @@ Menu de pipelines e dicas:
 [39. Enriquecimento de vias do Reactome](https://github.com/lmigueel/Bioinformatica/wiki/Enriquecimento-de-vias-do-Reactome)
 
 [40. Anotação de Ortologia Kegg (Kegg Orthology(KO)) com KofamKoala](https://github.com/lmigueel/Bioinformatica/wiki/Anota%C3%A7%C3%A3o-de-Ortologia-KEGG-(Kegg-Orthology(KO))-com-KofamKoala)
+
+[41. Análise de enriquecimento de doenças (dados Humano)](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-enriquecimento-de-doen%C3%A7as-(Disease-enrichment-analysis))
