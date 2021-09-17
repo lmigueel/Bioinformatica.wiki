@@ -20,7 +20,7 @@ Kaiju oferece quatro bancos de dados de referência para classificação, que s�
 * NCBI BLAST nr: sequências de proteínas de nr: Bacteria, Archaea e Viruses.
 * NCBI BLAST nr + euk: sequências de proteínas de nr: Bactérias, Archaea, Vírus, Fungos e eucariotos microbianos.
 
-Kaiju faz praticamente a mesma coisa que Centrifuge, mas usa uma abordagem metodológica diferente. Primeiro precisamos instalar o Kaiju. Novamente, executarei o kaiju em um ambiente conda separado. Agora posso instalar o kaiju a partir do código-fonte ou como pacote conda. O último é mais fácil, mas geralmente os pacotes conda podem ficar para trás em relação às versões do código-fonte. Normalmente comparo as datas de lançamento do pacote conda com o código-fonte e vejo o número de downloads. Nesse caso, a versão conda do kaiju parece boa. 
+Kaiju faz praticamente a mesma coisa que Centrifuge, mas usa uma abordagem metodológica diferente. Primeiro precisamos instalar o Kaiju. Novamente, executarei o kaiju em um ambiente conda separado. 
 
 # 2. Instalação
 
