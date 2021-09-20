@@ -49,12 +49,12 @@ Você deve acessar um dataset de E. Coli [aqui](https://figshare.com/articles/da
 
 A E. Coli possui tamanho estimado para seu genoma de 4.8Mb. Então, vou mostrar o canu para ambos os dados (PacBio e Nanopore):
 
-** Para Pacbio**
+**Para Pacbio**
 ```bash
 canu -p ecoli -d ecoli-pacbio genomeSize=4.8m -pacbio pacbio.fastq
 ```
 
-For Nanopore:
+**Para Nanopore**
 ```bash
 canu -p ecoli -d ecoli-oxford genomeSize=4.8m maxInputCoverage=100 -nanopore ecolk12mg1655_R10_3_guppy_345_HAC.fastq
 ```
@@ -67,7 +67,7 @@ Os arquivos de saída e intermediários estarão nos diretórios 'ecoli-pacbio' 
 
 ## 3.1 Montagem com o HiCanu
 
-HiCanu tem suporte para dados PacBio HiFi compactando homopolímeros, corrigindo erros isolados e mascarando erros sistemáticos. Vamos agora montar um conjunto de dados HiFi K12 de E. coli sequenciado pela PacBio disponível no [NCBI SRA](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971019) (3 GB). Ao montar, usamos -pacbio-hifi para especificar as reads de entrada:
+HiCanu tem suporte para dados PacBio HiFi compactando homopolímeros, corrigindo erros isolados e mascarando erros sistemáticos. Vamos agora montar um conjunto de dados HiFi K12 de E. coli sequenciado pela PacBio disponível no [NCBI SRA](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971019) (3 GB). Ao montar, usamos _-pacbio-hifi_ para especificar as reads de entrada:
 
 ```bash
 curl -L -o ecoli.fastq https://sra-pub-src-1.s3.amazonaws.com/SRR10971019/m54316_180808_005743.fastq.1
@@ -98,14 +98,14 @@ E vamos as explicações:
 * -d diretório de saída.
 * Os contigs montados estarão no diretório ecoli_run.
 
-Executamos previamente o software canu. Os resultados estão no arquivo canu_results.tar.gz. VocÊ pode extrair com ```tar -xzvf canu_results.tar.gz```.
+Executamos previamente o software canu. Os resultados estão no arquivo canu_results.tar.gz. Você pode extrair com ```tar -xzvf canu_results.tar.gz```.
 
 Você veria até três arquivos fasta:
-* .contigs.fasta: Resultado final da montagem filtrada. Se houver dois alelos para o genoma diplóide, apenas um alelo está incluído neste arquivo.
-* .unitigs.fasta: este arquivo inclui todos os caminhos alternativos, por exemplo, haplótipos alélicos são representados como duas sequências.
-* .unassembled.fasta: Um arquivo fasta de contigs com suporte insuficiente e não incluído em *.contigs.fasta.
+* *.contigs.fasta: Resultado final da montagem filtrada. Se houver dois alelos para o genoma diplóide, apenas um alelo está incluído neste arquivo.
+* *.unitigs.fasta: este arquivo inclui todos os caminhos alternativos, por exemplo, haplótipos alélicos são representados como duas sequências.
+* *.unassembled.fasta: Um arquivo fasta de contigs com suporte insuficiente e não incluído em *.contigs.fasta.
 
-Há também um arquivo * .report que fornece as estatísticas dos dados brutos e montagem final, incluindo N50 para as reads brutas, reads corrigidas de erros e montagem, bem como o comprimento total do conjunto.
+Há também um arquivo *.report que fornece as estatísticas dos dados brutos e montagem final, incluindo N50 para as reads brutas, reads corrigidas de erros e montagem, bem como o comprimento total do conjunto.
 
 # 4. Extras: opções de montagem segundo os reads
 
