@@ -87,3 +87,5 @@ Menu de pipelines e dicas:
 [42. Anotação de Cazy enzymes com dbcan2](https://github.com/lmigueel/Bioinformatica/wiki/dbcan2:-Anota%C3%A7%C3%A3o-de-CAZy-enzimas--(Carbohydrate-Active-enZYmes-Database))
 
 [43. Classificação taxonômica de reads com Kaiju e visualização com Krona](https://github.com/lmigueel/Bioinformatica/wiki/Classifica%C3%A7%C3%A3o-taxon%C3%B4mica-de-reads-com-Kaiju-e-visualiza%C3%A7%C3%A3o-com-Krona)
+
+[44. Montagem de reads longos com CANU (PacBio e Nanopore)](https://github.com/lmigueel/Bioinformatica/wiki/Montagem-de-reads-longos-com-Canu-(-Nanopore--e-PacBio))
