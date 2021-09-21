@@ -6,7 +6,7 @@ O sequenciamento de Nanopore é uma tecnologia única e escalonável que permite
 
 O sequenciamento PacBio oferece a visão mais abrangente de genomas, transcriptomas e epigenomas - incluindo o espectro completo de variação genética - fornecendo os maiores comprimentos médios de reads, maior precisão de consenso e cobertura mais uniforme de qualquer tecnologia de sequenciamento no mercado hoje. Ideal para montagem do genoma _de novo_ e caracterização da variação genética de humanos, animais, plantas e micróbios, este sistema apresenta ótica de alto desempenho, manuseio automatizado de líquidos e um sistema operacional intuitivo e inteligente. Da uma olhadinha nas aplicações e tecnologias deles [aqui](https://www.pacb.com/products-and-services/sequel-system/).
 
-Segundo um [artigo](https://academic.oup.com/g3journal/article/11/6/jkab083/6188627#266944834) que comparou as tecnologias de sequenciamento de reads longos em "bacteria and fly genomes", a melhor é PacBio Sequel II. 
+Segundo um [artigo](https://academic.oup.com/g3journal/article/11/6/jkab083/6188627#266944834) que comparou as tecnologias de sequenciamento de reads longos em "bacteria and fly genomes", a melhor é PacBio Sequel II. Os scripts usados você pode acessar [aqui](https://github.com/Dunning-Hotopp-Lab/Ecoli-Dana-LongReads#data.vis).
 
 Canu é um fork do Celera Assembler, projetado para sequenciamento de molécula única de alto ruído (como o PacBio RS II / Sequel ou Oxford Nanopore MinION).
 
