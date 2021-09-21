@@ -6,6 +6,8 @@ O sequenciamento de Nanopore é uma tecnologia única e escalonável que permite
 
 O sequenciamento PacBio oferece a visão mais abrangente de genomas, transcriptomas e epigenomas - incluindo o espectro completo de variação genética - fornecendo os maiores comprimentos médios de reads, maior precisão de consenso e cobertura mais uniforme de qualquer tecnologia de sequenciamento no mercado hoje. Ideal para montagem do genoma _de novo_ e caracterização da variação genética de humanos, animais, plantas e micróbios, este sistema apresenta ótica de alto desempenho, manuseio automatizado de líquidos e um sistema operacional intuitivo e inteligente. Da uma olhadinha nas aplicações e tecnologias deles [aqui](https://www.pacb.com/products-and-services/sequel-system/).
 
+Segundo um [artigo](https://academic.oup.com/g3journal/article/11/6/jkab083/6188627#266944834) que comparou as tecnologias de sequenciamento de reads longos em "bacteria and fly genomes", a melhor é PacBio Sequel II. 
+
 Canu é um fork do Celera Assembler, projetado para sequenciamento de molécula única de alto ruído (como o PacBio RS II / Sequel ou Oxford Nanopore MinION).
 
 Canu é um pipeline de montagem hierárquico executado em quatro etapas:
@@ -67,7 +69,7 @@ Os arquivos de saída e intermediários estarão nos diretórios 'ecoli-pacbio' 
 
 ## 3.1 Montagem com o HiCanu
 
-HiCanu tem suporte para dados PacBio HiFi compactando homopolímeros, corrigindo erros isolados e mascarando erros sistemáticos. Vamos agora montar um conjunto de dados HiFi K12 de E. coli sequenciado pela PacBio disponível no [NCBI SRA](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971019) (3 GB). Ao montar, usamos _-pacbio-hifi_ para especificar as reads de entrada:
+HiCanu tem suporte para dados PacBio HiFi compactando homopolímeros, corrigindo erros isolados e mascarando erros sistemáticos. Essa tecnologia é mais atual. Vamos agora montar um conjunto de dados HiFi K12 de E. coli sequenciado pela PacBio disponível no [NCBI SRA](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971019) (3 GB). Ao montar, usamos _-pacbio-hifi_ para especificar as reads de entrada:
 
 ```bash
 curl -L -o ecoli.fastq https://sra-pub-src-1.s3.amazonaws.com/SRR10971019/m54316_180808_005743.fastq.1
