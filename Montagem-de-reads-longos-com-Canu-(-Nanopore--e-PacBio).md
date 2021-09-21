@@ -49,7 +49,7 @@ curl -L -o pacbio.fastq http://gembox.cbcb.umd.edu/mhap/raw/ecoli_p6_25x.filtere
 
 Você deve acessar um dataset de E. Coli [aqui](https://figshare.com/articles/dataset/Ecoli_K12_MG1655_R10_3_HAC/11823087). Logo depois basta baixar o arquivo _ecolk12mg1655_R10_3_guppy_345_HAC.fastq.gz_ e extrair com o gunzip. 
 
-A E. Coli possui tamanho estimado para seu genoma de 4.8Mb. Então, vou mostrar o canu para ambos os dados (PacBio e Nanopore):
+A E. Coli k12 possui tamanho estimado para seu genoma de 4.8Mb. Então, vou mostrar o canu para ambos os dados (PacBio e Nanopore):
 
 **Para Pacbio**
 ```bash
@@ -69,7 +69,7 @@ Os arquivos de saída e intermediários estarão nos diretórios 'ecoli-pacbio' 
 
 ## 3.1 Montagem com o HiCanu
 
-HiCanu tem suporte para dados PacBio HiFi compactando homopolímeros, corrigindo erros isolados e mascarando erros sistemáticos. Essa tecnologia é mais atual. Vamos agora montar um conjunto de dados HiFi K12 de E. coli sequenciado pela PacBio disponível no [NCBI SRA](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971019) (3 GB). Ao montar, usamos _-pacbio-hifi_ para especificar as reads de entrada:
+HiCanu tem suporte para dados PacBio HiFi compactando homopolímeros, corrigindo erros isolados e mascarando erros sistemáticos. Essa tecnologia é mais atual. Vamos agora montar um conjunto de dados HiFi de E. coli k12 sequenciado pela PacBio disponível no [NCBI SRA](https://trace.ncbi.nlm.nih.gov/Traces/sra/?run=SRR10971019) (3 GB). Ao montar, usamos _-pacbio-hifi_ para especificar as reads de entrada:
 
 ```bash
 curl -L -o ecoli.fastq https://sra-pub-src-1.s3.amazonaws.com/SRR10971019/m54316_180808_005743.fastq.1
