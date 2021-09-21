@@ -113,7 +113,7 @@ Há também um arquivo *.report que fornece as estatísticas dos dados brutos e 
 
 Os reads são fornecidas ao CANU por opções que descrevem como as reads foram geradas e qual o nível de qualidade em que estão, por exemplo, -pacbio-raw indica que as leituras foram geradas em um instrumento PacBio RS II e não tiveram processamento feito para eles. Cada arquivo de leituras fornecido desta forma torna-se uma "biblioteca" de reads. As leituras deveriam ter sido (fisicamente) geradas todas ao mesmo tempo usando as mesmas etapas, mas talvez sequenciadas em vários batches. Em CANU, cada biblioteca tem um conjunto de opções que definem vários parâmetros algorítmicos, por exemplo, o quão devemos trimar. 
 
-Por padrão, todas as tarefas de top-level necessárias são realizadas (as opções _-pacbio_ e _-nanopore_ assumem os reads como brutos e não cortados, enquanto _-pacbio-hifi_ são considerados corrigidos e cortados). É possível executar exatamente uma tarefa especificando suas características dos reads. Essas opções podem ser úteis se você deseja corrigir as leituras uma vez e tentar muitos assemblies diferentes, como mencionei logo acima com o uso da opção _-correct_.
+Por padrão, todas as tarefas de top-level necessárias são realizadas (as opções _-pacbio_ e _-nanopore_ assumem os reads como brutos e não cortados, enquanto _-pacbio-hifi_ são considerados corrigidos e trimados). É possível executar exatamente uma tarefa especificando suas características dos reads. Essas opções podem ser úteis se você deseja corrigir as leituras uma vez e tentar muitos assemblies diferentes, como mencionei logo acima com o uso da opção _-correct_.
 
 # 5. Referências
 
@@ -121,7 +121,7 @@ https://github.com/marbl/canu
 
 Koren S, Walenz BP, Berlin K, Miller JR, Phillippy AM. Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Genome Research. (2017). doi:10.1101/gr.215087.116
 
-
+TVEDTE, Eric S. et al. Comparison of long read sequencing technologies in interrogating bacteria and fly genomes. G3 Genes| Genomes| Genetics, 2021.
 
 
 
