@@ -117,3 +117,8 @@ E estes são os montadores segundo os reads que você possui:
 * **Hidrido:** SPAdes, MaSuRCA, Unicycler e abyss.
 
 Você pode verificar a qualidade da montagem com o BUSCO ou QUAST. Os posts ainda estão pra sair!
+
+# Referências
+
+Bankevich, Anton, et al. "SPAdes: a new genome assembly algorithm and its applications to single-cell sequencing." Journal of computational biology 19.5 (2012): 455-477.
+
