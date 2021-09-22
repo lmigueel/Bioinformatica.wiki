@@ -11,14 +11,14 @@ Montar um genoma possui várias etapas e processos. Caso queira saber mais sobre
 ## 1.2 Por que a montagem do genoma é um problema difícil?
 
 * **Polimorfismo**
-> Diploide (com pares de cromossomos): As reads de regiões em cromossomos homólogos podem ser diferentes
-> Quimera: Um organismo com vários genomas na mesma amostra
-> Vários indivíduos
+* 1. Diploide (com pares de cromossomos): As reads de regiões em cromossomos homólogos podem ser diferentes
+* 2. Quimera: Um organismo com vários genomas na mesma amostra
+* 3. Vários indivíduos
 
 * **Repeats**
-> Grandes repetições, duplicações segmentares ... 40 Kb e mais!
-> Poliploidia: Duplicações de genoma inteiro; Múltiplas cópias de cromossomos
-> Erro de Sequenciamento: Diferentes tecnologias de sequenciamento têm diferentes tipos de erros
+* 1. Grandes repetições, duplicações segmentares ... 40 Kb e mais!
+* 2. Poliploidia: Duplicações de genoma inteiro; Múltiplas cópias de cromossomos
+* 3. Erro de Sequenciamento: Diferentes tecnologias de sequenciamento têm diferentes tipos de erros
 ```
 A precisão da base varia - pontuações de Phred
 Logaritmicamente vinculado à probabilidade de erro
@@ -29,7 +29,7 @@ Q40: P [chamada de base errada] = 1 em 10.000
 Q50: P [chamada de base errada] = 1 em 100.000
 Q50 é considerado muito bom
 ```
-> Contaminação da amostra:  A contaminação de humanos, bactérias e vírus são comuns 
+* Contaminação da amostra:  A contaminação de humanos, bactérias e vírus são comuns 
 
 ## 1.3 Tipos de montadores
 
@@ -39,14 +39,13 @@ Existem duas classes principais de montagem do genoma: Overlap Layout Consensus 
 
 O Overlap Layout Consensus (OLC) é um método de montagem que pega todas as reads e localiza as sobreposições entre elas e, em seguida, cria uma sequência de consenso a partir das leituras sobrepostas alinhadas.
 
-
 * Gráfico De Bruijn (DBG) ou abordagem k-mer
 
- > Corte as leituras em k-mers (subsequencias de tamanho k)
- > Construa DBG a partir de k-mers
- > Represente uma sequência em termos de seus componentes k-mer
- > Encontre o caminho Euleriano no grafo
- > Derive a sequência do genoma do grafo
+* 1. Corte as leituras em k-mers (subsequencias de tamanho k)
+* 2. Construa DBG a partir de k-mers
+* 3. Represente uma sequência em termos de seus componentes k-mer
+* 4. Encontre o caminho Euleriano no grafo
+* 5. Derive a sequência do genoma do grafo
 
 Exemplo de DBG você encontra [AQUI](https://www.youtube.com/watch?v=TNYZZKrjCSk).
 
@@ -78,7 +77,7 @@ Os binários você encontra [aqui](https://github.com/ablab/spades#sec2.1).
 
 Vamos supor que tenhamos reads paired-end de bacteria, denominados ```bacteria_R1.fastq``` e ```bacteria_R2.fastq```.
 
-Após fazer toda a parte de [QUALIDADE](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-qualidade---NGS) e [TRIMAGEM] (https://github.com/lmigueel/Bioinformatica/wiki/Limpeza-de-reads-(Trimagem)), bora montar. 
+Após fazer toda a parte de [QUALIDADE](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-qualidade---NGS) e [TRIMAGEM](https://github.com/lmigueel/Bioinformatica/wiki/Limpeza-de-reads-(Trimagem)), bora montar. 
 
 Vamos ainda supor que o Trimmomatic nos rendeu um arquivo razoável de não pareados. Importante usar o máximo possível. Então chamaremos esse arquivo de ```unpaired_bacteria.fastq```. Aconselho a pegar os unpaired do foward no trimmomatic. 
 
