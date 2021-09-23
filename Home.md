@@ -91,3 +91,5 @@ Menu de pipelines e dicas:
 [44. Montagem de reads longos com CANU (PacBio e Nanopore)](https://github.com/lmigueel/Bioinformatica/wiki/Montagem-de-reads-longos-com-Canu-(-Nanopore--e-PacBio))
 
 [45. Montagem de genomas com SPAdes](https://github.com/lmigueel/Bioinformatica/wiki/Montagem-de-genomas-com-SPAdes)
+
+[46. 100 projetos resolvidos de Machine Learning em python](https://github.com/lmigueel/Bioinformatica/wiki/100-projetos-resolvidos-de-Machine-Learning-em-python)
