@@ -30,7 +30,7 @@ Na literatura, não é incomum ver valores de RNA-Seq representados na escala lo
 Para verificar como o seu dado de expressão de comporta após as normalizações, você pode executar os comandos abaixo. Vou supor que você carregou a sua **matriz de expressão em read counts** com o nome de _data_. Você tem os read counts e deseja realizar análises posteriores de co-expressão. Logo, você deve normalizar os dados pelo log() ou pela função vst()? ** eu prefiro a vst() **. 
 
 A função vst() criada tem como padrão genérico o uso do DESeq, mas você deve alterar a variável 'condition' segundo a sua amostra.
-Um exemplo de dados para usar abaixo você pode baixar [AQUI](inesdesantiago.github.io/SeqQC.blog/ChIPQC_post4/rnaseq_lusc_example_SeqQC.Rda) e apenas rodar o comando ```load("rnaseq_lusc_example_SeqQC.Rda")``` que ele já irá aplicar na variável _data_.
+Um exemplo de dados para usar abaixo você pode baixar [AQUI](http://inesdesantiago.github.io/SeqQC.blog/ChIPQC_post4/rnaseq_lusc_example_SeqQC.Rda) e apenas rodar o comando ```load("rnaseq_lusc_example_SeqQC.Rda")``` que ele já irá aplicar na variável _data_.
 
 ```R
 load("rnaseq_lusc_example_SeqQC.Rda")
