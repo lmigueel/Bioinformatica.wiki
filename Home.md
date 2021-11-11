@@ -93,3 +93,5 @@ Menu de pipelines e dicas:
 [45. Montagem de genomas com SPAdes](https://github.com/lmigueel/Bioinformatica/wiki/Montagem-de-genomas-com-SPAdes)
 
 [46. 100 projetos resolvidos de Machine Learning em python](https://github.com/lmigueel/Bioinformatica/wiki/100-projetos-resolvidos-de-Machine-Learning-em-python)
+
+[47. Normalização em dados de rede de co-expressão](https://github.com/lmigueel/Bioinformatica/wiki/Normaliza%C3%A7%C3%A3o-de-dados---redes-de-co-express%C3%A3o)
