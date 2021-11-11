@@ -70,9 +70,10 @@ yeastseq[c(1:100)]
 getName(yeast)
 ```
 
-Agora vamos extrair sequências de um FASTA. Para isso vou criar um arquivo chamado ```list.txt``` que contém os IDs de interesse que quero extrair. Tomando como base o FASTA na Seção 1, o arquivo ```list.txt``` será:
+Agora vamos extrair sequências de um FASTA. Para isso vou criar um arquivo chamado ```list.txt``` que contém os IDs de interesse que quero extrair. O header também existe e deixarei como genes. Tomando como base o FASTA na Seção 1, o arquivo ```list.txt``` será:
 
 ```
+genes
 Seq2
 Seq4
 ```
