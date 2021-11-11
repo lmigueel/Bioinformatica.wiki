@@ -18,7 +18,7 @@ ATCTACGAGCAGCGACATTA
 
 # 2. Instalação
 
-Para tais análises, vamos utilizar o pacote ```seqin``` no R. Você pode instalá-lo diretamente no RStudio.
+Para tais análises, vamos utilizar o pacote ```seqinr``` no R. Você pode instalá-lo diretamente no RStudio.
 
 ```R
 #install.packages("seqinr")
@@ -44,7 +44,7 @@ yeastseq <- yeast[[1]]
 Caso você queira retornar a sequência em uma string diretamente, use:
 ```R
 #Como string
-yeastseq2 <- getSequence(yeast$YAL001C,as.string = TRUE)
+yeastseq2 <- getSequence(yeast$Seq1,as.string = TRUE)
 yeastseq2
 ```
 
@@ -76,6 +76,8 @@ Agora vamos extrair sequências de um FASTA. Para isso vou criar um arquivo cham
 Seq2
 Seq4
 ```
+
+Here we go:
 
 ```R
 ## Subset de sequencias por uma lista
