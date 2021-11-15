@@ -77,9 +77,9 @@ Faltou citar o Transdecoder, que também já falamos e pode ser acessado [AQUI](
 
 | Processing | Tools | Description|
 -----|-----|-----|
-	||BLAST|	A suite of tools to find regions of similarity between DNA and protein sequences|
-	||HHpred|	Sensitive protein homology detection, function, and structure prediction|
-	||HMMER|	Homology based search|
+||BLAST|	A suite of tools to find regions of similarity between DNA and protein sequences|
+||HHpred|	Sensitive protein homology detection, function, and structure prediction|
+||HMMER|	Homology based search|
 
 Já citamos o [BLAST](https://github.com/lmigueel/Bioinformatica/wiki/BLAST) e [HMMER](https://github.com/lmigueel/Bioinformatica/wiki/Anota%C3%A7%C3%A3o-em-montagens-de-novo-de-transcriptoma-(Pannzer2,-HMMER--e-SwissProt)).
 
@@ -87,8 +87,8 @@ Já citamos o [BLAST](https://github.com/lmigueel/Bioinformatica/wiki/BLAST) e [
 
 | Processing | Tools | Description|
 -----|-----|-----|
-	||MAFFT, ClustalW|	Multiple sequence alignment for DNA and protein sequences|
-	||MUSCLE	|Multiple sequence alignment for protein sequences|
+||MAFFT, ClustalW|	Multiple sequence alignment for DNA and protein sequences|
+||MUSCLE	|Multiple sequence alignment for protein sequences|
 
 As ideias do MAFFT podem ser acessadas no nosso post [AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Alinhamento-com-MAFFT-e-visualiza%C3%A7%C3%A3o-com-Aliview). 
 
@@ -96,7 +96,7 @@ As ideias do MAFFT podem ser acessadas no nosso post [AQUI](https://github.com/l
 
 | Processing | Tools | Description|
 -----|-----|-----|
-	||CAT, Kraken, Centrifuge, Kaiju|	Assign taxonomic labels to reads or assembled contigs|
+||CAT, Kraken, Centrifuge, Kaiju|	Assign taxonomic labels to reads or assembled contigs|
 
 Venha saber mais sobre o Kaiju [AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Classifica%C3%A7%C3%A3o-taxon%C3%B4mica-de-reads-com-Kaiju-e-visualiza%C3%A7%C3%A3o-com-Krona). 
 
@@ -104,8 +104,8 @@ Venha saber mais sobre o Kaiju [AQUI](https://github.com/lmigueel/Bioinformatica
 	
 | Processing | Tools | Description|
 -----|-----|-----|
-	||RaxML, PhyML	|Inference of large phylogenetic trees|
-	||BEAST	|A software package for phylogenetic analysis with an emphasis on time-scaled trees|
+||RaxML, PhyML	|Inference of large phylogenetic trees|
+||BEAST	|A software package for phylogenetic analysis with an emphasis on time-scaled trees|
 
 Ainda não falamos sobre modelos de filogenia, mas logo vem. 
 
@@ -115,25 +115,25 @@ Ainda não falamos sobre modelos de filogenia, mas logo vem.
 
 | Processing | Tools | Description|
 -----|-----|-----|
-	||GRAViTy|Classification of eukaryotic viruses|
-	||vConTACT|Classification of double stranded DNA viruses of bacteria and archaea|
-	||VICTOR|Genome based phylogeny and classification of prokaryotic viruses|
-	||DEmARC|Classification of viruses based on genetic divergence|
+||GRAViTy|Classification of eukaryotic viruses|
+||vConTACT|Classification of double stranded DNA viruses of bacteria and archaea|
+||VICTOR|Genome based phylogeny and classification of prokaryotic viruses|
+||DEmARC|Classification of viruses based on genetic divergence|
 
 
 ## 2.10 RNA secondary structures
 	
 | Processing | Tools | Description|
 -----|-----|-----|
-	||mfold/UNAFold|	RNA secondary structure prediction|
-	||ViennaRNA package|	Suite of tools to perform RNA structures prediction and comparison|
-	||LocARNA	|Structure-guided multiple sequence alignment of RNA sequences|
+||mfold/UNAFold|	RNA secondary structure prediction|
+||ViennaRNA package|	Suite of tools to perform RNA structures prediction and comparison|
+||LocARNA	|Structure-guided multiple sequence alignment of RNA sequences|
 
 ## 2.11 Transcriptomics
 	
 | Processing | Tools | Description|
 -----|-----|-----|
-	||DESeq2, Sleuth| Statistical analysis of RNA-seq data|
+||DESeq2, Sleuth| Statistical analysis of RNA-seq data|
 
 Já realizei a postagem de vários assuntos relacionados a Transcriptomica, tais como [GSEA](https://github.com/lmigueel/Bioinformatica/wiki/Gene-Set-Enrichment-Analysis-(GSEA)), [download do SRA](https://github.com/lmigueel/Bioinformatica/wiki/Download-de-dados-do-SRA-(Sequence-Read-Archive)), [DESeq2](https://github.com/lmigueel/Bioinformatica/wiki/DESeq2), [PCA com dados de RNA-Seq](https://github.com/lmigueel/Bioinformatica/wiki/PCA--(Principal-Component-Analysis)-em-dados-de-RNA-Seq), [Análise com genoma de referência](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-RNA-Seq-com-genoma-de-refer%C3%AAncia), [Quantificação de dados de RNA-Seq](https://github.com/lmigueel/Bioinformatica/wiki/Quantifica%C3%A7%C3%A3o-de-reads-de-dados-de-RNA-Seq),[Sleuth](https://github.com/lmigueel/Bioinformatica/wiki/Express%C3%A3o-diferencial-com-Sleuth) e [Anotação em montagens de novo de transcriptomas](https://github.com/lmigueel/Bioinformatica/wiki/Anota%C3%A7%C3%A3o-em-montagens-de-novo-de-transcriptoma-(Pannzer2,-HMMER--e-SwissProt)). 
 
@@ -141,9 +141,9 @@ Já realizei a postagem de vários assuntos relacionados a Transcriptomica, tais
 	
 | Processing | Tools | Description|
 -----|-----|-----|
-	||ViralZone|Link specific knowledge for each virus family with viral protein and genomic sequences|
-	||Virus Variation Resource|	A community portal for viral sequence data|
-	||Virus Pathogen Database and Analysis Resource (ViPR)|	An integrated repository of data and analysis tools for multiple virus families|
+||ViralZone|Link specific knowledge for each virus family with viral protein and genomic sequences|
+||Virus Variation Resource|	A community portal for viral sequence data|
+||Virus Pathogen Database and Analysis Resource (ViPR)|	An integrated repository of data and analysis tools for multiple virus families|
 
 Todos estes bancos são legais, e já realizei pesquisas com dados de Covid-19
 
