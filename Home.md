@@ -97,3 +97,5 @@ Menu de pipelines e dicas:
 [47. Normalização em dados de rede de co-expressão](https://github.com/lmigueel/Bioinformatica/wiki/Normaliza%C3%A7%C3%A3o-de-dados-em-redes-de-co-express%C3%A3o)
 
 [48. Extraindo sequências de um FASTA usando o R](https://github.com/lmigueel/Bioinformatica/wiki/Extraindo-sequ%C3%AAncias-de-um-FASTA-usando-o-R)
+
+[49. Análise de similaridade semântica usando Gene Ontology (GO)](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-similaridade-sem%C3%A2ntica-usando-Gene-Ontology-(GO))
