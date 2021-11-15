@@ -38,7 +38,7 @@ Vamos dar ênfase nas ferramentas apresentadas na seção do artigo em questão 
 
 Nesta seção as ferramentas estão todas cobertas, e já realizamos posts aqui sobre várias delas, como [Trimommatic](https://github.com/lmigueel/Bioinformatica/wiki/Limpeza-de-reads-(Trimagem)), [MultiQC](https://github.com/lmigueel/Bioinformatica/wiki/MultiQC---rel%C3%A1torio-de-dados-de-ferramentas-de-Bioinform%C3%A1tica) e [FastQC](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-qualidade---NGS).
 
-# 2.2 Genome assembly tools
+## 2.2 Genome assembly tools
 
 | Processing | Tools | Description|
 -----|-----|-----|
