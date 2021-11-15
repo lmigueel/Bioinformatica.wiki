@@ -68,7 +68,7 @@ Suponha que temos o gene g1 anotado por conjuntos de termos GO igual a GO1 = {go
 GOSemSim::geneSim("241", "251", semData = hsGO, measure = "Wang", combine = "BMA")
 
 ## $ geneSim
-## [1] 0,149
+## [1] 0.149
 ##
 ## $ GO1
 ## [1] "GO: 0004364" "GO: 0004464" "GO: 0004602" "GO: 0005515" "GO: 0047485"
