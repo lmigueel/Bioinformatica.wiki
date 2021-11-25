@@ -72,8 +72,8 @@ Background|30.000|600|29400|
 Minha lista | 100| 10 | 90 |
 
 ```R
-> phyper(9, 600, 29400, 100, lower.tail= FALSE)
-[1]  3.276244e-05
+> phyper(90, 600, 29400, 100, lower.tail= FALSE)
+[1]  3.47147e-146
 ```
 
 ou até utilizando a matriz para o teste de Fisher:
