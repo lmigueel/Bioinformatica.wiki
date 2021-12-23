@@ -101,3 +101,5 @@ Menu de pipelines e dicas:
 [49. Análise de similaridade semântica usando Gene Ontology (GO)](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-similaridade-sem%C3%A2ntica-usando-Gene-Ontology-(GO))
 
 [50. Virus Bioinformatics](https://github.com/lmigueel/Bioinformatica/wiki/Virus-Bioinformatics)
+
+[51. Redes biológicas e teoria dos grafos](https://github.com/lmigueel/Bioinformatica/wiki/Redes-biol%C3%B3gicas-e-teoria-dos-grafos)
