@@ -1,0 +1,1 @@
+Artigo publicado por mim no Linkedin. Acesse [AQUI](https://www.linkedin.com/pulse/como-integrar-dados-de-transcript%C3%B4mica-e-metabol%C3%B4mica-lucas-miguel/)
