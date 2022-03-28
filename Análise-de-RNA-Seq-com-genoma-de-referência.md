@@ -147,7 +147,7 @@ PRONTO!
 
 ## Já possuo o transcriptoma de referência
 
-Caso você já possua o transcriptoma de referência (caso for um arquivo de cDNA), basta partir para as análises de quantificações (ACESSE AQUI) e de expressão diferencial (ACESSE AQUI).
+Caso você já possua o transcriptoma de referência (caso for um arquivo de cDNA), basta partir para as análises de quantificações ([ACESSE AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Quantifica%C3%A7%C3%A3o-de-reads-de-dados-de-RNA-Seq)) e de expressão diferencial ([ACESSE AQUI](https://github.com/lmigueel/Bioinformatica/wiki/Express%C3%A3o-diferencial-com-Sleuth)).
 
 ## Citação
 
