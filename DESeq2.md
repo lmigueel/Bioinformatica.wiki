@@ -26,7 +26,7 @@ Todos os comandos abaixo são para reordenar as colunas da matriz, caso alguma e
 col_ordering = c(1,2,3,4,5,6)
 rnaseqMatrix = data[,col_ordering]
 rnaseqMatrix = round(rnaseqMatrix)
-rnaseqMatrix = rnaseqMatrix[rowSums(cpm(rnaseqMatrix) > 1) >= 2,]
+rnaseqMatrix = rnaseqMatrix[rowSums(rnaseqMatrix) >= 2,]
 ```
 
 O próximo passo é alterar as colunas e criar o Full Dataframe, que contém todas as informações.
