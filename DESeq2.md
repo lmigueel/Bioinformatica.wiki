@@ -99,7 +99,7 @@ data = read.table("kallisto.isoform.counts.matrix", header=T, row.names=1, com='
 col_ordering = c(1,2,3,4,5,6)
 rnaseqMatrix = data[,col_ordering]
 rnaseqMatrix = round(rnaseqMatrix)
-rnaseqMatrix = rnaseqMatrix[rowSums(cpm(rnaseqMatrix) > 1) >= 2,]
+rnaseqMatrix = rnaseqMatrix[rowSums(rnaseqMatrix) >= 2,]
 conditions = data.frame(conditions=factor(c(rep("Controle", 3), rep("Tratado", 3))))
 rownames(conditions) = colnames(rnaseqMatrix)
 ddsFullCountTable <- DESeqDataSetFromMatrix(
@@ -107,7 +107,7 @@ ddsFullCountTable <- DESeqDataSetFromMatrix(
   colData = conditions,
   design = ~ conditions)
 dds = DESeq(ddsFullCountTable)
-contrast=c("conditions","Controle","Tratado")
+contrast=c("conditions","Tratado","Controle")
 res = results(dds, contrast)
 baseMeanA <- rowMeans(counts(dds, normalized=TRUE)[,colData(dds)$conditions == "Controle"])
 baseMeanB <- rowMeans(counts(dds, normalized=TRUE)[,colData(dds)$conditions == "Tratado"])
