@@ -41,10 +41,11 @@ ddsFullCountTable <- DESeqDataSetFromMatrix(
 ```
 
 Agora partimos para análise em si, e geramos o resultado.
+Se você colocar a variável _contrast_ sendo como indicado abaixo, o valor do _log2FC_, quando positivo, indicará uma maior expressão no Tratado em relação ao controle. 
 
 ```R
 dds = DESeq(ddsFullCountTable)
-contrast=c("conditions","Controle","Tratado")
+contrast=c("conditions","Tratado","Controle")
 res = results(dds, contrast)
 ```
 
