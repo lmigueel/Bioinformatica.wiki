@@ -1,5 +1,8 @@
 Welcome to the Bioinformatica Wiki Brasil!
 
+Por favor, cite: 
+[![DOI](https://sandbox.zenodo.org/badge/361907313.svg)](https://sandbox.zenodo.org/badge/latestdoi/361907313)
+
 Menu de pipelines e dicas:
 
 [1. Análise de qualidade - NGS](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-de-qualidade---NGS)
