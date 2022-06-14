@@ -1,7 +1,7 @@
 Welcome to the Bioinformatica Wiki Brasil!
 
 Por favor, cite: 
-[![DOI](https://sandbox.zenodo.org/badge/361907313.svg)](https://sandbox.zenodo.org/badge/latestdoi/361907313)
+Lucas Miguel de Carvalho. (2022). Bioinformatica: Bioinformatica 1.0 (1.0). Zenodo. https://doi.org/10.5281/zenodo.6583568.
 
 Menu de pipelines e dicas:
 
