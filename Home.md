@@ -110,3 +110,5 @@ Menu de pipelines e dicas:
 [52. Como integrar análise de redes proteína proteína (PPI) e de co expressão para identificar genes chave (key genes)](https://github.com/lmigueel/Bioinformatica/wiki/Como-integrar-an%C3%A1lise-de-redes-prote%C3%ADna-prote%C3%ADna-(PPI)-e-de-co-express%C3%A3o-para-identificar-genes-chave-(key-genes))
 
 [53. Como integrar dados de Transcriptômica e Metabolômica: explicando os dados e métodos](https://github.com/lmigueel/Bioinformatica/wiki/Como-integrar-dados-de-Transcript%C3%B4mica-e-Metabol%C3%B4mica:-explicando-os-dados-e-m%C3%A9todos)
+
+[54. Maneira mais rápida de fazer o download de dados de NGS do SRA/NCBI](https://github.com/lmigueel/Bioinformatica/wiki/Maneira-mais-r%C3%A1pida-de-fazer-o-download-de-dados-de-NGS-do-NCBI-SRA)
