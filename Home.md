@@ -112,3 +112,5 @@ Menu de pipelines e dicas:
 [53. Como integrar dados de Transcriptômica e Metabolômica: explicando os dados e métodos](https://github.com/lmigueel/Bioinformatica/wiki/Como-integrar-dados-de-Transcript%C3%B4mica-e-Metabol%C3%B4mica:-explicando-os-dados-e-m%C3%A9todos)
 
 [54. Maneira mais rápida de fazer o download de dados de NGS do SRA/NCBI](https://github.com/lmigueel/Bioinformatica/wiki/Maneira-mais-r%C3%A1pida-de-fazer-o-download-de-dados-de-NGS-do-NCBI-SRA)
+
+[55. Análise das redes proteína-proteína do STRING](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-das-redes-prote%C3%ADna-prote%C3%ADna-do-STRING)
