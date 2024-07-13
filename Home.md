@@ -114,3 +114,5 @@ Menu de pipelines e dicas:
 [54. Maneira mais rápida de fazer o download de dados de NGS do SRA/NCBI](https://github.com/lmigueel/Bioinformatica/wiki/Maneira-mais-r%C3%A1pida-de-fazer-o-download-de-dados-de-NGS-do-NCBI-SRA)
 
 [55. Análise das redes proteína-proteína do STRING](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-das-redes-prote%C3%ADna-prote%C3%ADna-do-STRING)
+
+[56. Uso correto de cores - Visualização de dados](https://github.com/lmigueel/Bioinformatica/wiki/Uso-correto-de-cores-%E2%80%90-Visualiza%C3%A7%C3%A3o-de-dados)
