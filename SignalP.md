@@ -17,7 +17,9 @@ O servidor [SignalP 6.0](https://services.healthtech.dtu.dk/services/SignalP-6.0
 
 **Output:** O relatório inclui várias informações, como a probabilidade de presença de um peptídeo sinal, o sítio de clivagem predito e a probabilidade de que a proteína siga a via secretora. Os resultados são apresentados de forma gráfica e tabular, facilitando a interpretação.
 
-**Exemplo de uma proteína secretora**. Repare no score do peptídeo sinal. Este valor é zero quando não há peptídeo sinal. 
+# **3. Exemplo de uma proteína secretora**. 
+
+Repare no score do peptídeo sinal. Este valor é zero quando não há peptídeo sinal. 
 
 Para proteínas eucarióticas: Lembre-se, a presença ou ausência de um peptídeo sinal não é tudo sobre a localização de uma proteína! Se você quiser saber mais sobre a classificação de suas proteínas eucarióticas, experimente o preditor de localização subcelular de proteínas [DeepLoc](https://services.healthtech.dtu.dk/service.php?DeepLoc).
 
