@@ -117,7 +117,7 @@ Menu de pipelines e dicas:
 
 [56. Uso correto de cores - Visualização de dados](https://github.com/lmigueel/Bioinformatica/wiki/Uso-correto-de-cores-%E2%80%90-Visualiza%C3%A7%C3%A3o-de-dados)
 
-[57. Análise Fatorial de Dados Mistos ( Factor Analysis of Mixed Data ‐ FAMD) ](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-Fatorial-de-Dados-Mistos-(-Factor-Analysis-of-Mixed-Data-%E2%80%90-FAMD))
+[57. Análise Fatorial de Dados Mistos ( Factor Analysis of Mixed Data ‐ FAMD) ](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-Fatorial-de-Dados-Mistos-ou-Factor-Analysis-of-Mixed-Data-%E2%80%90-FAMD)
 
 [58. Predição de virulência - proteínas](https://github.com/lmigueel/Bioinformatica/wiki/Predi%C3%A7%C3%A3o-de-virul%C3%AAncia-%E2%80%90-prote%C3%ADnas)
 
