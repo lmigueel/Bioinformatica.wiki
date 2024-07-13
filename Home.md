@@ -116,3 +116,5 @@ Menu de pipelines e dicas:
 [55. Análise das redes proteína-proteína do STRING](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-das-redes-prote%C3%ADna-prote%C3%ADna-do-STRING)
 
 [56. Uso correto de cores - Visualização de dados](https://github.com/lmigueel/Bioinformatica/wiki/Uso-correto-de-cores-%E2%80%90-Visualiza%C3%A7%C3%A3o-de-dados)
+
+[57. Análise Fatorial de Dados Mistos ( Factor Analysis of Mixed Data ‐ FAMD) ](https://github.com/lmigueel/Bioinformatica/wiki/An%C3%A1lise-Fatorial-de-Dados-Mistos-(-Factor-Analysis-of-Mixed-Data-%E2%80%90-FAMD))
