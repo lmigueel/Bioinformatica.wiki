@@ -74,7 +74,7 @@ Caso você tenha os adaptadores do seu sequenciamento, troque o arquivo TruSeq3-
 Ele aceita arquivo .gz como entrada. Isso é ótimo.
 
 ```bash
-trimmomatic PE -threads 4 biblioteca_1.fq.gz biblioteca_1.fq.gz biblioteca_1.Ptrim.fq biblioteca_1.Utrim.fq biblioteca_2.Ptrim.fq biblioteca_2.Utrim.fq ILLUMINACLIP:TruSeq3-PE-2.fa:2:30:10 SLIDINGWINDOW:5:30 LEADING:20 TRAILING:20 MINLEN:100 AVGQUAL:30
+trimmomatic PE -threads 4 biblioteca_1.fq.gz biblioteca_2.fq.gz biblioteca_1.Ptrim.fq biblioteca_1.Utrim.fq biblioteca_2.Ptrim.fq biblioteca_2.Utrim.fq ILLUMINACLIP:TruSeq3-PE-2.fa:2:30:10 SLIDINGWINDOW:5:30 LEADING:20 TRAILING:20 MINLEN:100 AVGQUAL:30
 ```
 Explicação dos parâmetros:
 
