@@ -1,0 +1,3 @@
+No mundo da genômica e da Bioinformática, entender como alterações genômicas impactam diferentes níveis da biologia molecular é essencial. Hoje, vou falar sobre a atenuação, uma métrica poderosa para investigar como as alterações no número de cópias de genes (CNVs) influenciam a expressão gênica (mRNA) e os níveis proteicos.
+
+Link: [Atenuação em dados multi-ômicos: Impacto de CNVs no mRNA e nas Proteínas](https://www.linkedin.com/pulse/explorando-atenua%C3%A7%C3%A3o-em-dados-multi-%C3%B4micos-impacto-de-lucas-miguel-yuqxf/?trackingId=YLNTIAhqSnGBpQE9phs%2FVQ%3D%3D)
