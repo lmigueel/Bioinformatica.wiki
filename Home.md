@@ -122,3 +122,6 @@ Menu de pipelines e dicas:
 [58. Predição de virulência - proteínas](https://github.com/lmigueel/Bioinformatica/wiki/Predi%C3%A7%C3%A3o-de-virul%C3%AAncia-%E2%80%90-prote%C3%ADnas)
 
 [59. SignalP](https://github.com/lmigueel/Bioinformatica/wiki/SignalP)
+
+[60. Atenuação em dados multi‐ômicos: Impacto de CNVs no mRNA e nas Proteínas](
+https://github.com/lmigueel/Bioinformatica/wiki/Atenua%C3%A7%C3%A3o-em-dados-multi%E2%80%90%C3%B4micos:-Impacto-de-CNVs-no-mRNA-e-nas-Prote%C3%ADnas)
